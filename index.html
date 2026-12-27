@@ -134,6 +134,11 @@
       <div class="subtitle">Project 433417 (US Cloud) · last refresh <span id="refreshTime">—</span></div>
     </div>
     <div class="actions">
+      <select id="rangeSelect" title="Time range" style="padding:8px 10px;border:1.5px solid #d1d5db;border-radius:6px;font-size:13px;background:white;color:#1f2937;cursor:pointer;">
+        <option value="all">All time</option>
+        <option value="30">Last 30 days</option>
+        <option value="7">Last 7 days</option>
+      </select>
       <button id="settingsBtn" class="secondary">⚙ Filters</button>
       <button id="refresh" class="secondary">↻ Refresh</button>
       <span class="small-link" id="changeKey">change key</span>
@@ -167,17 +172,17 @@
       <div class="kpi-sub" id="kpiVisitorsTodayDelta"></div>
     </div>
     <div class="card">
-      <h3>Visitors last 7d</h3>
+      <h3>Visitors (<span class="rl">7d</span>)</h3>
       <div class="kpi" id="kpiVisitors7d">—</div>
       <div class="kpi-sub">unique users</div>
     </div>
     <div class="card">
-      <h3>Unique downloaders (7d)</h3>
+      <h3>Unique downloaders (<span class="rl">7d</span>)</h3>
       <div class="kpi" id="kpiDownloads7d">—</div>
       <div class="kpi-sub">free month PDF</div>
     </div>
     <div class="card">
-      <h3>Unique waitlist signups (7d)</h3>
+      <h3>Unique waitlist signups (<span class="rl">7d</span>)</h3>
       <div class="kpi" id="kpiWaitlist7d">—</div>
       <div class="kpi-sub">printed-books interest</div>
     </div>
@@ -186,11 +191,11 @@
   <!-- Funnel + traffic chart -->
   <div class="grid">
     <div class="card chart-card">
-      <h3>Conversion funnel (last 7 days)</h3>
+      <h3>Conversion funnel (<span class="rl">7d</span>)</h3>
       <div class="chart-wrap"><canvas id="funnelChart"></canvas></div>
     </div>
     <div class="card chart-card">
-      <h3>Daily visitors (last 14 days)</h3>
+      <h3>Daily visitors (<span id="trafficLabel">last 14 days</span>)</h3>
       <div class="chart-wrap"><canvas id="trafficChart"></canvas></div>
     </div>
   </div>
@@ -198,15 +203,15 @@
   <!-- Selection breakdowns -->
   <div class="grid">
     <div class="card">
-      <h3>Top traditions (unique users, 7d)</h3>
+      <h3>Top traditions (unique users, <span class="rl">7d</span>)</h3>
       <div id="traditionTable" class="loading">loading…</div>
     </div>
     <div class="card">
-      <h3>Top regions (unique users, 7d)</h3>
+      <h3>Top regions (unique users, <span class="rl">7d</span>)</h3>
       <div id="regionTable" class="loading">loading…</div>
     </div>
     <div class="card">
-      <h3>Top grades (unique users, 7d)</h3>
+      <h3>Top grades (unique users, <span class="rl">7d</span>)</h3>
       <div id="gradeTable" class="loading">loading…</div>
     </div>
   </div>
@@ -214,7 +219,7 @@
   <!-- Event firehose -->
   <div class="grid">
     <div class="card chart-card">
-      <h3>Event volume by type (last 7 days)</h3>
+      <h3>Event volume by type (<span class="rl">7d</span>)</h3>
       <div id="eventTable" class="loading">loading…</div>
     </div>
   </div>
@@ -225,6 +230,30 @@ const PROJECT_ID = '433417';
 const HOST = 'https://us.posthog.com';
 const KEY_STORAGE = 'melmoon_posthog_key';
 const EXCLUDED_IDS_STORAGE = 'melmoon_excluded_distinct_ids';
+const RANGE_STORAGE = 'melmoon_range';
+const RANGES = { all: { short: 'all time', long: 'all time' }, '30': { short: '30d', long: 'last 30 days' }, '7': { short: '7d', long: 'last 7 days' } };
+
+function getRange() {
+  let r = null;
+  try { r = localStorage.getItem(RANGE_STORAGE); } catch (e) {}
+  return RANGES[r] ? r : 'all';
+}
+function setRange(r) { try { localStorage.setItem(RANGE_STORAGE, r); } catch (e) {} }
+function rangeShort() { return RANGES[getRange()].short; }
+
+// SQL condition for the selected time range. minDays widens short ranges (used by the daily chart).
+function rangeCond(minDays = 0) {
+  const r = getRange();
+  if (r === 'all') return '1 = 1';
+  return `timestamp >= now() - INTERVAL ${Math.max(Number(r), minDays)} DAY`;
+}
+
+function updateRangeLabels() {
+  const r = getRange();
+  document.querySelectorAll('.rl').forEach(el => { el.textContent = RANGES[r].short; });
+  $('trafficLabel').textContent = r === 'all' ? 'all time' : `last ${Math.max(Number(r), 14)} days`;
+  $('rangeSelect').value = r;
+}
 
 const $ = (id) => document.getElementById(id);
 
@@ -298,17 +327,17 @@ async function loadKPIs() {
   const last7 = await runQuery(`
     SELECT count(DISTINCT person_id) AS users
     FROM events
-    WHERE event = '$pageview' AND timestamp >= now() - INTERVAL 7 DAY${ex}
+    WHERE event = '$pageview' AND ${rangeCond()}${ex}
   `);
   const downloads7 = await runQuery(`
     SELECT count(DISTINCT person_id) AS uniq_downloads
     FROM events
-    WHERE event = 'free_month_started' AND timestamp >= now() - INTERVAL 7 DAY${ex}
+    WHERE event = 'free_month_started' AND ${rangeCond()}${ex}
   `);
   const waitlist7 = await runQuery(`
     SELECT count(DISTINCT person_id) AS uniq_signups
     FROM events
-    WHERE event = 'waitlist_submitted' AND timestamp >= now() - INTERVAL 7 DAY${ex}
+    WHERE event = 'waitlist_submitted' AND ${rangeCond()}${ex}
   `);
 
   const t = today.results[0]?.[0] ?? 0;
@@ -334,7 +363,7 @@ async function loadFunnel() {
       count(DISTINCT person_id) FILTER (WHERE event = 'get_full_month_clicked') AS clicked_buy,
       count(DISTINCT person_id) FILTER (WHERE event = 'free_month_started') AS downloaded
     FROM events
-    WHERE timestamp >= now() - INTERVAL 7 DAY${ex}
+    WHERE ${rangeCond()}${ex}
   `);
   const [pv, cust, clk, dl] = data.results[0] ?? [0,0,0,0];
   const labels = ['Visited', 'Customized', 'Clicked Get Free', 'Downloaded'];
@@ -382,9 +411,10 @@ async function loadTraffic() {
   const data = await runQuery(`
     SELECT toDate(timestamp) AS day, count(DISTINCT person_id) AS users
     FROM events
-    WHERE event = '$pageview' AND timestamp >= now() - INTERVAL 14 DAY${ex}
+    WHERE event = '$pageview' AND ${rangeCond(14)}${ex}
     GROUP BY day
     ORDER BY day
+    LIMIT 5000
   `);
   const labels = data.results.map(r => r[0]);
   const values = data.results.map(r => r[1]);
@@ -437,7 +467,7 @@ async function loadBreakdowns() {
   const trad = await runQuery(`
     SELECT properties.tradition AS tradition, count(DISTINCT person_id) AS users
     FROM events
-    WHERE event = 'tradition_toggled' AND timestamp >= now() - INTERVAL 7 DAY${ex}
+    WHERE event = 'tradition_toggled' AND ${rangeCond()}${ex}
     GROUP BY tradition ORDER BY users DESC LIMIT 10
   `);
   renderTable('traditionTable', trad.results, [{label:'Tradition'}, {label:'Users'}]);
@@ -448,7 +478,7 @@ async function loadBreakdowns() {
     FROM events
     WHERE event = 'country_toggled'
       AND properties.action = 'add'
-      AND timestamp >= now() - INTERVAL 7 DAY${ex}
+      AND ${rangeCond()}${ex}
     GROUP BY country ORDER BY users DESC LIMIT 10
   `);
   renderTable('regionTable', reg.results, [{label:'Region'}, {label:'Users'}]);
@@ -457,7 +487,7 @@ async function loadBreakdowns() {
   const grade = await runQuery(`
     SELECT properties.age AS age, count(DISTINCT person_id) AS users
     FROM events
-    WHERE event = 'get_full_month_clicked' AND timestamp >= now() - INTERVAL 7 DAY${ex}
+    WHERE event = 'get_full_month_clicked' AND ${rangeCond()}${ex}
     GROUP BY age ORDER BY users DESC LIMIT 10
   `);
   renderTable('gradeTable', grade.results.map(r => {
@@ -469,14 +499,15 @@ async function loadBreakdowns() {
   const ev = await runQuery(`
     SELECT event, count() AS n, count(DISTINCT person_id) AS users
     FROM events
-    WHERE timestamp >= now() - INTERVAL 7 DAY${ex}
+    WHERE ${rangeCond()}${ex}
     GROUP BY event ORDER BY n DESC LIMIT 25
   `);
-  renderTable('eventTable', ev.results, [{label:'Event'}, {label:'Events (7d)'}, {label:'Unique users'}]);
+  renderTable('eventTable', ev.results, [{label:'Event'}, {label:`Events (${rangeShort()})`}, {label:'Unique users'}]);
 }
 
 async function loadAll() {
   clearError();
+  updateRangeLabels();
   try {
     await Promise.all([
       loadKPIs(),
@@ -517,6 +548,7 @@ $('saveKey').onclick = () => {
 };
 
 $('refresh').onclick = () => loadAll();
+$('rangeSelect').onchange = (e) => { setRange(e.target.value); loadAll(); };
 $('changeKey').onclick = () => {
   if (confirm('Forget the saved API key on this device?')) {
     clearKey();
