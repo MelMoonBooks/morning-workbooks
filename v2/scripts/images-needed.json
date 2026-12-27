@@ -1,0 +1,4169 @@
+[
+  {
+    "file": "december_01.png",
+    "month": 12,
+    "day": 1,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a Christmas tree",
+    "exists": false
+  },
+  {
+    "file": "december_02.png",
+    "month": 12,
+    "day": 2,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a star",
+    "exists": false
+  },
+  {
+    "file": "december_03.png",
+    "month": 12,
+    "day": 3,
+    "year": 2026,
+    "source": "universal",
+    "subject": "an angel",
+    "exists": false
+  },
+  {
+    "file": "december_04.png",
+    "month": 12,
+    "day": 4,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a candle",
+    "exists": false
+  },
+  {
+    "file": "december_05.png",
+    "month": 12,
+    "day": 5,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a bell",
+    "exists": false
+  },
+  {
+    "file": "december_06.png",
+    "month": 12,
+    "day": 6,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a wreath",
+    "exists": false
+  },
+  {
+    "file": "december_07.png",
+    "month": 12,
+    "day": 7,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a stocking",
+    "exists": false
+  },
+  {
+    "file": "december_08.png",
+    "month": 12,
+    "day": 8,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a snowflake",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_08.png",
+    "month": 12,
+    "day": 8,
+    "year": 2026,
+    "source": "christian-catholic",
+    "subject": "Mary in white robes — Immaculate Conception",
+    "exists": false
+  },
+  {
+    "file": "december_09.png",
+    "month": 12,
+    "day": 9,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a snowman",
+    "exists": false
+  },
+  {
+    "file": "december_10.png",
+    "month": 12,
+    "day": 10,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a starry sky",
+    "exists": false
+  },
+  {
+    "file": "december_11.png",
+    "month": 12,
+    "day": 11,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a gingerbread house",
+    "exists": false
+  },
+  {
+    "file": "december_12.png",
+    "month": 12,
+    "day": 12,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a reindeer",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_12.png",
+    "month": 12,
+    "day": 12,
+    "year": 2026,
+    "source": "christian-catholic",
+    "subject": "Our Lady of Guadalupe with roses",
+    "exists": false
+  },
+  {
+    "file": "december_13.png",
+    "month": 12,
+    "day": 13,
+    "year": 2026,
+    "source": "universal",
+    "subject": "the manger scene",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_13.png",
+    "month": 12,
+    "day": 13,
+    "year": 2026,
+    "source": "christian-catholic",
+    "subject": "Saint Lucy with candles",
+    "exists": false
+  },
+  {
+    "file": "december_14.png",
+    "month": 12,
+    "day": 14,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a gift",
+    "exists": false
+  },
+  {
+    "file": "december_15.png",
+    "month": 12,
+    "day": 15,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a candy cane",
+    "exists": false
+  },
+  {
+    "file": "india/december_15.png",
+    "month": 12,
+    "day": 15,
+    "year": 2026,
+    "source": "region:india",
+    "subject": "a cup of chai",
+    "exists": false
+  },
+  {
+    "file": "december_16.png",
+    "month": 12,
+    "day": 16,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a dove",
+    "exists": false
+  },
+  {
+    "file": "december_17.png",
+    "month": 12,
+    "day": 17,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a shepherd and sheep",
+    "exists": false
+  },
+  {
+    "file": "december_18.png",
+    "month": 12,
+    "day": 18,
+    "year": 2026,
+    "source": "universal",
+    "subject": "Christmas cookies",
+    "exists": false
+  },
+  {
+    "file": "december_19.png",
+    "month": 12,
+    "day": 19,
+    "year": 2026,
+    "source": "universal",
+    "subject": "the star of Bethlehem",
+    "exists": false
+  },
+  {
+    "file": "december_20.png",
+    "month": 12,
+    "day": 20,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a sleigh",
+    "exists": false
+  },
+  {
+    "file": "december_21.png",
+    "month": 12,
+    "day": 21,
+    "year": 2026,
+    "source": "universal",
+    "subject": "the three wise men",
+    "exists": false
+  },
+  {
+    "file": "december_22.png",
+    "month": 12,
+    "day": 22,
+    "year": 2026,
+    "source": "universal",
+    "subject": "holly berries",
+    "exists": false
+  },
+  {
+    "file": "december_23.png",
+    "month": 12,
+    "day": 23,
+    "year": 2026,
+    "source": "universal",
+    "subject": "baby Jesus",
+    "exists": false
+  },
+  {
+    "file": "december_24.png",
+    "month": 12,
+    "day": 24,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a Christmas Eve sky",
+    "exists": false
+  },
+  {
+    "file": "december_25.png",
+    "month": 12,
+    "day": 25,
+    "year": 2026,
+    "source": "universal",
+    "subject": "the nativity",
+    "exists": false
+  },
+  {
+    "file": "december_26.png",
+    "month": 12,
+    "day": 26,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a winter bird",
+    "exists": false
+  },
+  {
+    "file": "december_27.png",
+    "month": 12,
+    "day": 27,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a snowy village",
+    "exists": false
+  },
+  {
+    "file": "december_28.png",
+    "month": 12,
+    "day": 28,
+    "year": 2026,
+    "source": "universal",
+    "subject": "fireworks",
+    "exists": false
+  },
+  {
+    "file": "december_29.png",
+    "month": 12,
+    "day": 29,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a Christmas scene",
+    "exists": false
+  },
+  {
+    "file": "december_30.png",
+    "month": 12,
+    "day": 30,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a New Year's scene",
+    "exists": false
+  },
+  {
+    "file": "december_31.png",
+    "month": 12,
+    "day": 31,
+    "year": 2026,
+    "source": "universal",
+    "subject": "a peace dove",
+    "exists": false
+  },
+  {
+    "file": "january_01.png",
+    "month": 1,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a new year banner",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/january_01.png",
+    "month": 1,
+    "day": 1,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Mary the Mother of God",
+    "exists": false
+  },
+  {
+    "file": "january_02.png",
+    "month": 1,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a snowflake",
+    "exists": false
+  },
+  {
+    "file": "january_03.png",
+    "month": 1,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a penguin",
+    "exists": false
+  },
+  {
+    "file": "january_04.png",
+    "month": 1,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "mittens",
+    "exists": false
+  },
+  {
+    "file": "january_05.png",
+    "month": 1,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a scarf",
+    "exists": false
+  },
+  {
+    "file": "january_06.png",
+    "month": 1,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a winter hat",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/january_06.png",
+    "month": 1,
+    "day": 6,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "the three wise men with gifts",
+    "exists": false
+  },
+  {
+    "file": "january_07.png",
+    "month": 1,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sled",
+    "exists": false
+  },
+  {
+    "file": "january_08.png",
+    "month": 1,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a snowball fight",
+    "exists": false
+  },
+  {
+    "file": "january_09.png",
+    "month": 1,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an igloo",
+    "exists": false
+  },
+  {
+    "file": "january_10.png",
+    "month": 1,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a polar bear",
+    "exists": false
+  },
+  {
+    "file": "january_11.png",
+    "month": 1,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a winter bird",
+    "exists": false
+  },
+  {
+    "file": "january_12.png",
+    "month": 1,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a frosty window",
+    "exists": false
+  },
+  {
+    "file": "january_13.png",
+    "month": 1,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a mug of hot cocoa",
+    "exists": false
+  },
+  {
+    "file": "january_14.png",
+    "month": 1,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an ice skater",
+    "exists": false
+  },
+  {
+    "file": "hindu/january_14.png",
+    "month": 1,
+    "day": 14,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a Pongal pot",
+    "exists": false
+  },
+  {
+    "file": "india/january_14.png",
+    "month": 1,
+    "day": 14,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "kites in the sky",
+    "exists": false
+  },
+  {
+    "file": "january_15.png",
+    "month": 1,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a snowy owl",
+    "exists": false
+  },
+  {
+    "file": "hindu/january_15.png",
+    "month": 1,
+    "day": 15,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "kites in the sky for Makar Sankranti",
+    "exists": false
+  },
+  {
+    "file": "india/january_15.png",
+    "month": 1,
+    "day": 15,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a rangoli pattern",
+    "exists": false
+  },
+  {
+    "file": "january_16.png",
+    "month": 1,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "snow clouds",
+    "exists": false
+  },
+  {
+    "file": "january_17.png",
+    "month": 1,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a deer in the snow",
+    "exists": false
+  },
+  {
+    "file": "january_18.png",
+    "month": 1,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pine tree",
+    "exists": false
+  },
+  {
+    "file": "january_19.png",
+    "month": 1,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a wolf howling",
+    "exists": false
+  },
+  {
+    "file": "january_20.png",
+    "month": 1,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "stars in the winter sky",
+    "exists": false
+  },
+  {
+    "file": "january_21.png",
+    "month": 1,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a snow rabbit",
+    "exists": false
+  },
+  {
+    "file": "january_22.png",
+    "month": 1,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "snow boots",
+    "exists": false
+  },
+  {
+    "file": "january_23.png",
+    "month": 1,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an arctic fox",
+    "exists": false
+  },
+  {
+    "file": "january_24.png",
+    "month": 1,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a winter moon",
+    "exists": false
+  },
+  {
+    "file": "january_25.png",
+    "month": 1,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "ice crystals",
+    "exists": false
+  },
+  {
+    "file": "january_26.png",
+    "month": 1,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sleeping bear",
+    "exists": false
+  },
+  {
+    "file": "india/january_26.png",
+    "month": 1,
+    "day": 26,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "the Indian flag",
+    "exists": false
+  },
+  {
+    "file": "january_27.png",
+    "month": 1,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "snowflakes",
+    "exists": false
+  },
+  {
+    "file": "january_28.png",
+    "month": 1,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a cozy cabin",
+    "exists": false
+  },
+  {
+    "file": "january_29.png",
+    "month": 1,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a robin",
+    "exists": false
+  },
+  {
+    "file": "january_30.png",
+    "month": 1,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "seeds in the ground",
+    "exists": false
+  },
+  {
+    "file": "january_31.png",
+    "month": 1,
+    "day": 31,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sunrise",
+    "exists": false
+  },
+  {
+    "file": "february_01.png",
+    "month": 2,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a big red heart",
+    "exists": false
+  },
+  {
+    "file": "february_02.png",
+    "month": 2,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "hearts",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/february_02.png",
+    "month": 2,
+    "day": 2,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "candles for Candlemas",
+    "exists": false
+  },
+  {
+    "file": "hindu/february_02.png",
+    "month": 2,
+    "day": 2,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Saraswati with a veena",
+    "exists": false
+  },
+  {
+    "file": "february_03.png",
+    "month": 2,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "roses",
+    "exists": false
+  },
+  {
+    "file": "february_04.png",
+    "month": 2,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Valentine card",
+    "exists": false
+  },
+  {
+    "file": "february_05.png",
+    "month": 2,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a heart wreath",
+    "exists": false
+  },
+  {
+    "file": "february_06.png",
+    "month": 2,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a teddy bear",
+    "exists": false
+  },
+  {
+    "file": "february_07.png",
+    "month": 2,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a mailbox",
+    "exists": false
+  },
+  {
+    "file": "february_08.png",
+    "month": 2,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pink flowers",
+    "exists": false
+  },
+  {
+    "file": "february_09.png",
+    "month": 2,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "friendship bracelets",
+    "exists": false
+  },
+  {
+    "file": "february_10.png",
+    "month": 2,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "heart balloons",
+    "exists": false
+  },
+  {
+    "file": "february_11.png",
+    "month": 2,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a cupcake",
+    "exists": false
+  },
+  {
+    "file": "february_12.png",
+    "month": 2,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "birds sharing a heart",
+    "exists": false
+  },
+  {
+    "file": "february_13.png",
+    "month": 2,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Valentine tree",
+    "exists": false
+  },
+  {
+    "file": "february_14.png",
+    "month": 2,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a big Valentine heart",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/february_14.png",
+    "month": 2,
+    "day": 14,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Valentine with hearts",
+    "exists": false
+  },
+  {
+    "file": "india/february_14.png",
+    "month": 2,
+    "day": 14,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a lotus flower",
+    "exists": false
+  },
+  {
+    "file": "february_15.png",
+    "month": 2,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a rainbow with hearts",
+    "exists": false
+  },
+  {
+    "file": "february_16.png",
+    "month": 2,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a crown",
+    "exists": false
+  },
+  {
+    "file": "february_17.png",
+    "month": 2,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a love letter",
+    "exists": false
+  },
+  {
+    "file": "february_18.png",
+    "month": 2,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a heart garden",
+    "exists": false
+  },
+  {
+    "file": "february_19.png",
+    "month": 2,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a kindness tree",
+    "exists": false
+  },
+  {
+    "file": "february_20.png",
+    "month": 2,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "flowers for a friend",
+    "exists": false
+  },
+  {
+    "file": "february_21.png",
+    "month": 2,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "butterflies",
+    "exists": false
+  },
+  {
+    "file": "february_22.png",
+    "month": 2,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "love birds",
+    "exists": false
+  },
+  {
+    "file": "february_23.png",
+    "month": 2,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a heart mobile",
+    "exists": false
+  },
+  {
+    "file": "february_24.png",
+    "month": 2,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "Valentine cookies",
+    "exists": false
+  },
+  {
+    "file": "february_25.png",
+    "month": 2,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a family portrait",
+    "exists": false
+  },
+  {
+    "file": "february_26.png",
+    "month": 2,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a heart kite",
+    "exists": false
+  },
+  {
+    "file": "february_27.png",
+    "month": 2,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pink castle",
+    "exists": false
+  },
+  {
+    "file": "february_28.png",
+    "month": 2,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a heart-shaped island",
+    "exists": false
+  },
+  {
+    "file": "march_01.png",
+    "month": 3,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a flower garden",
+    "exists": false
+  },
+  {
+    "file": "march_02.png",
+    "month": 3,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "tulips",
+    "exists": false
+  },
+  {
+    "file": "march_03.png",
+    "month": 3,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a butterfly",
+    "exists": false
+  },
+  {
+    "file": "hindu/march_03.png",
+    "month": 3,
+    "day": 3,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "children playing Holi with colors",
+    "exists": false
+  },
+  {
+    "file": "india/march_03.png",
+    "month": 3,
+    "day": 3,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "children playing Holi",
+    "exists": false
+  },
+  {
+    "file": "march_04.png",
+    "month": 3,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a rainbow",
+    "exists": false
+  },
+  {
+    "file": "hindu/march_04.png",
+    "month": 3,
+    "day": 4,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Krishna with a flute",
+    "exists": false
+  },
+  {
+    "file": "march_05.png",
+    "month": 3,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sea turtle",
+    "exists": false
+  },
+  {
+    "file": "march_06.png",
+    "month": 3,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "spring birds",
+    "exists": false
+  },
+  {
+    "file": "march_07.png",
+    "month": 3,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a beach scene",
+    "exists": false
+  },
+  {
+    "file": "march_08.png",
+    "month": 3,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "flowers",
+    "exists": false
+  },
+  {
+    "file": "march_09.png",
+    "month": 3,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a caterpillar",
+    "exists": false
+  },
+  {
+    "file": "march_10.png",
+    "month": 3,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "ocean waves",
+    "exists": false
+  },
+  {
+    "file": "march_11.png",
+    "month": 3,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "baby chicks",
+    "exists": true
+  },
+  {
+    "file": "march_12.png",
+    "month": 3,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a kite",
+    "exists": true
+  },
+  {
+    "file": "march_13.png",
+    "month": 3,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "Holi colors",
+    "exists": true
+  },
+  {
+    "file": "march_14.png",
+    "month": 3,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bird nest with eggs",
+    "exists": true
+  },
+  {
+    "file": "march_15.png",
+    "month": 3,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spring tree",
+    "exists": true
+  },
+  {
+    "file": "march_16.png",
+    "month": 3,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "fish in the sea",
+    "exists": true
+  },
+  {
+    "file": "march_17.png",
+    "month": 3,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a shamrock",
+    "exists": true
+  },
+  {
+    "file": "christian-catholic/march_17.png",
+    "month": 3,
+    "day": 17,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Patrick with a shamrock",
+    "exists": false
+  },
+  {
+    "file": "march_18.png",
+    "month": 3,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bunny",
+    "exists": true
+  },
+  {
+    "file": "march_19.png",
+    "month": 3,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "waves and sand",
+    "exists": true
+  },
+  {
+    "file": "christian-catholic/march_19.png",
+    "month": 3,
+    "day": 19,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Joseph the carpenter",
+    "exists": false
+  },
+  {
+    "file": "march_20.png",
+    "month": 3,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "tulips",
+    "exists": true
+  },
+  {
+    "file": "march_21.png",
+    "month": 3,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a hula dancer",
+    "exists": true
+  },
+  {
+    "file": "march_22.png",
+    "month": 3,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Hawaiian sunset",
+    "exists": true
+  },
+  {
+    "file": "hindu/march_22.png",
+    "month": 3,
+    "day": 22,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Holi colors",
+    "exists": false
+  },
+  {
+    "file": "march_23.png",
+    "month": 3,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "plumeria flowers",
+    "exists": false
+  },
+  {
+    "file": "march_24.png",
+    "month": 3,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spring picnic",
+    "exists": false
+  },
+  {
+    "file": "march_25.png",
+    "month": 3,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a ladybug",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/march_25.png",
+    "month": 3,
+    "day": 25,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "the angel Gabriel and Mary",
+    "exists": false
+  },
+  {
+    "file": "march_26.png",
+    "month": 3,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "ducks on a pond",
+    "exists": false
+  },
+  {
+    "file": "march_27.png",
+    "month": 3,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bee and flowers",
+    "exists": false
+  },
+  {
+    "file": "march_28.png",
+    "month": 3,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "spring rain and rainbow",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/march_28.png",
+    "month": 3,
+    "day": 28,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "the empty tomb",
+    "exists": false
+  },
+  {
+    "file": "march_29.png",
+    "month": 3,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "baby animals",
+    "exists": false
+  },
+  {
+    "file": "march_30.png",
+    "month": 3,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a garden",
+    "exists": false
+  },
+  {
+    "file": "march_31.png",
+    "month": 3,
+    "day": 31,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spring scene",
+    "exists": false
+  },
+  {
+    "file": "april_01.png",
+    "month": 4,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "Easter eggs",
+    "exists": false
+  },
+  {
+    "file": "april_02.png",
+    "month": 4,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an Easter bunny",
+    "exists": false
+  },
+  {
+    "file": "april_03.png",
+    "month": 4,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "baby chicks",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/april_03.png",
+    "month": 4,
+    "day": 3,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "palm branches for Palm Sunday",
+    "exists": false
+  },
+  {
+    "file": "april_04.png",
+    "month": 4,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an Easter cross",
+    "exists": false
+  },
+  {
+    "file": "april_05.png",
+    "month": 4,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an Easter basket filled with eggs",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/april_05.png",
+    "month": 4,
+    "day": 5,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "the empty tomb with a lily",
+    "exists": false
+  },
+  {
+    "file": "april_06.png",
+    "month": 4,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a baby lamb",
+    "exists": false
+  },
+  {
+    "file": "hindu/april_06.png",
+    "month": 4,
+    "day": 6,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Rama with a bow",
+    "exists": false
+  },
+  {
+    "file": "april_07.png",
+    "month": 4,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "tulips",
+    "exists": false
+  },
+  {
+    "file": "april_08.png",
+    "month": 4,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "April rain",
+    "exists": false
+  },
+  {
+    "file": "april_09.png",
+    "month": 4,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "palm branches",
+    "exists": false
+  },
+  {
+    "file": "april_10.png",
+    "month": 4,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a robin",
+    "exists": false
+  },
+  {
+    "file": "april_11.png",
+    "month": 4,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a butterfly",
+    "exists": false
+  },
+  {
+    "file": "april_12.png",
+    "month": 4,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "daisies",
+    "exists": false
+  },
+  {
+    "file": "april_13.png",
+    "month": 4,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bird nest with eggs",
+    "exists": false
+  },
+  {
+    "file": "hindu/april_13.png",
+    "month": 4,
+    "day": 13,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Hanuman the monkey god",
+    "exists": false
+  },
+  {
+    "file": "april_14.png",
+    "month": 4,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "Easter lilies",
+    "exists": false
+  },
+  {
+    "file": "april_15.png",
+    "month": 4,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spring garden",
+    "exists": false
+  },
+  {
+    "file": "india/april_15.png",
+    "month": 4,
+    "day": 15,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "mangoes on a tree",
+    "exists": false
+  },
+  {
+    "file": "april_16.png",
+    "month": 4,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a frog on a lily pad",
+    "exists": false
+  },
+  {
+    "file": "april_17.png",
+    "month": 4,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a worm in the rain",
+    "exists": false
+  },
+  {
+    "file": "april_18.png",
+    "month": 4,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "spring clouds",
+    "exists": false
+  },
+  {
+    "file": "april_19.png",
+    "month": 4,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "ducklings",
+    "exists": false
+  },
+  {
+    "file": "april_20.png",
+    "month": 4,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spring rainbow",
+    "exists": false
+  },
+  {
+    "file": "april_21.png",
+    "month": 4,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a kite",
+    "exists": false
+  },
+  {
+    "file": "april_22.png",
+    "month": 4,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "the earth",
+    "exists": false
+  },
+  {
+    "file": "april_23.png",
+    "month": 4,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bee on a flower",
+    "exists": false
+  },
+  {
+    "file": "april_24.png",
+    "month": 4,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "cherry blossoms",
+    "exists": false
+  },
+  {
+    "file": "april_25.png",
+    "month": 4,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a snail",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/april_25.png",
+    "month": 4,
+    "day": 25,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Mark with a lion",
+    "exists": false
+  },
+  {
+    "file": "april_26.png",
+    "month": 4,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a ladybug",
+    "exists": false
+  },
+  {
+    "file": "april_27.png",
+    "month": 4,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "muddy boots",
+    "exists": false
+  },
+  {
+    "file": "april_28.png",
+    "month": 4,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "irises",
+    "exists": false
+  },
+  {
+    "file": "april_29.png",
+    "month": 4,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a seedling sprouting",
+    "exists": false
+  },
+  {
+    "file": "april_30.png",
+    "month": 4,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spring pond",
+    "exists": false
+  },
+  {
+    "file": "may_01.png",
+    "month": 5,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a May basket of spring flowers",
+    "exists": true
+  },
+  {
+    "file": "christian-catholic/may_01.png",
+    "month": 5,
+    "day": 1,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Mary crowned with flowers",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_01.png",
+    "month": 5,
+    "day": 1,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Buddha sitting on a lotus",
+    "exists": false
+  },
+  {
+    "file": "may_02.png",
+    "month": 5,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "roses",
+    "exists": true
+  },
+  {
+    "file": "may_03.png",
+    "month": 5,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "the bright May sun",
+    "exists": true
+  },
+  {
+    "file": "india/may_03.png",
+    "month": 5,
+    "day": 3,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a rangoli at a doorway",
+    "exists": true
+  },
+  {
+    "file": "may_04.png",
+    "month": 5,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a mother bird and nest",
+    "exists": true
+  },
+  {
+    "file": "may_05.png",
+    "month": 5,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bouquet of flowers",
+    "exists": true
+  },
+  {
+    "file": "may_06.png",
+    "month": 5,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a butterfly garden",
+    "exists": true
+  },
+  {
+    "file": "may_07.png",
+    "month": 5,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a flower garden",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_07.png",
+    "month": 5,
+    "day": 7,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Krishna playing his flute under a tree",
+    "exists": true
+  },
+  {
+    "file": "may_08.png",
+    "month": 5,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a honeybee",
+    "exists": true
+  },
+  {
+    "file": "may_09.png",
+    "month": 5,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a mother and child hug",
+    "exists": true
+  },
+  {
+    "file": "may_10.png",
+    "month": 5,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a flower crown",
+    "exists": true
+  },
+  {
+    "file": "india/may_10.png",
+    "month": 5,
+    "day": 10,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a peacock",
+    "exists": true
+  },
+  {
+    "file": "may_11.png",
+    "month": 5,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a picnic basket",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_11.png",
+    "month": 5,
+    "day": 11,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Buddha sitting on a lotus",
+    "exists": true
+  },
+  {
+    "file": "may_12.png",
+    "month": 5,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "lily of the valley",
+    "exists": true
+  },
+  {
+    "file": "may_13.png",
+    "month": 5,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a heart made of flowers",
+    "exists": true
+  },
+  {
+    "file": "christian-catholic/may_13.png",
+    "month": 5,
+    "day": 13,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Our Lady of Fatima with a rosary",
+    "exists": true
+  },
+  {
+    "file": "may_14.png",
+    "month": 5,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a gift for mom",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_14.png",
+    "month": 5,
+    "day": 14,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Ganesha at the doorway with offerings",
+    "exists": true
+  },
+  {
+    "file": "may_15.png",
+    "month": 5,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a tree in bloom",
+    "exists": true
+  },
+  {
+    "file": "may_16.png",
+    "month": 5,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a ladybug",
+    "exists": true
+  },
+  {
+    "file": "may_17.png",
+    "month": 5,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sea turtle",
+    "exists": true
+  },
+  {
+    "file": "india/may_17.png",
+    "month": 5,
+    "day": 17,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a glass of mango lassi",
+    "exists": true
+  },
+  {
+    "file": "may_18.png",
+    "month": 5,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spring rainbow",
+    "exists": true
+  },
+  {
+    "file": "may_19.png",
+    "month": 5,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "daisies in a field",
+    "exists": true
+  },
+  {
+    "file": "may_20.png",
+    "month": 5,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "kites in the sky",
+    "exists": true
+  },
+  {
+    "file": "may_21.png",
+    "month": 5,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a caterpillar",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_21.png",
+    "month": 5,
+    "day": 21,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Hanuman flying with a mountain",
+    "exists": true
+  },
+  {
+    "file": "may_22.png",
+    "month": 5,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "fluffy clouds",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_22.png",
+    "month": 5,
+    "day": 22,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Lord Shiva meditating on a mountain",
+    "exists": true
+  },
+  {
+    "file": "india/may_22.png",
+    "month": 5,
+    "day": 22,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a marigold garland (toran) at a doorway",
+    "exists": true
+  },
+  {
+    "file": "may_23.png",
+    "month": 5,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a snail on a leaf",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_23.png",
+    "month": 5,
+    "day": 23,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a tulsi plant at a doorway",
+    "exists": true
+  },
+  {
+    "file": "india/may_23.png",
+    "month": 5,
+    "day": 23,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "an Indian thali platter",
+    "exists": true
+  },
+  {
+    "file": "may_24.png",
+    "month": 5,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a frog",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_24.png",
+    "month": 5,
+    "day": 24,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Garuda the eagle of Lord Vishnu",
+    "exists": true
+  },
+  {
+    "file": "india/may_24.png",
+    "month": 5,
+    "day": 24,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a child playing cricket",
+    "exists": true
+  },
+  {
+    "file": "may_25.png",
+    "month": 5,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pond with ducks",
+    "exists": true
+  },
+  {
+    "file": "may_26.png",
+    "month": 5,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "dandelions",
+    "exists": true
+  },
+  {
+    "file": "may_27.png",
+    "month": 5,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "strawberries",
+    "exists": true
+  },
+  {
+    "file": "may_28.png",
+    "month": 5,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a schoolhouse",
+    "exists": true
+  },
+  {
+    "file": "hindu/may_28.png",
+    "month": 5,
+    "day": 28,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a child doing the tree pose",
+    "exists": true
+  },
+  {
+    "file": "may_29.png",
+    "month": 5,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pencils and crayons",
+    "exists": true
+  },
+  {
+    "file": "may_30.png",
+    "month": 5,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a summer scene",
+    "exists": true
+  },
+  {
+    "file": "may_31.png",
+    "month": 5,
+    "day": 31,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a dragonfly",
+    "exists": true
+  },
+  {
+    "file": "india/may_31.png",
+    "month": 5,
+    "day": 31,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "kids waving the Indian flag",
+    "exists": true
+  },
+  {
+    "file": "june_01.png",
+    "month": 6,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a beach scene",
+    "exists": true
+  },
+  {
+    "file": "june_02.png",
+    "month": 6,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "ocean waves",
+    "exists": true
+  },
+  {
+    "file": "june_03.png",
+    "month": 6,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "seashells",
+    "exists": true
+  },
+  {
+    "file": "june_04.png",
+    "month": 6,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a crab",
+    "exists": true
+  },
+  {
+    "file": "hindu/june_04.png",
+    "month": 6,
+    "day": 4,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Saraswati with her veena and books",
+    "exists": true
+  },
+  {
+    "file": "june_05.png",
+    "month": 6,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "colorful fish",
+    "exists": true
+  },
+  {
+    "file": "june_06.png",
+    "month": 6,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "the summer sun",
+    "exists": true
+  },
+  {
+    "file": "june_07.png",
+    "month": 6,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a starfish",
+    "exists": true
+  },
+  {
+    "file": "india/june_07.png",
+    "month": 6,
+    "day": 7,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a tabla drum and sitar",
+    "exists": true
+  },
+  {
+    "file": "june_08.png",
+    "month": 6,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sea turtle",
+    "exists": true
+  },
+  {
+    "file": "june_09.png",
+    "month": 6,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Hawaiian lei",
+    "exists": true
+  },
+  {
+    "file": "june_10.png",
+    "month": 6,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a hula dancer",
+    "exists": true
+  },
+  {
+    "file": "june_11.png",
+    "month": 6,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "plumeria flowers",
+    "exists": true
+  },
+  {
+    "file": "hindu/june_11.png",
+    "month": 6,
+    "day": 11,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a glowing diya lamp",
+    "exists": true
+  },
+  {
+    "file": "june_12.png",
+    "month": 6,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Hawaiian rainbow",
+    "exists": true
+  },
+  {
+    "file": "june_13.png",
+    "month": 6,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "palm trees",
+    "exists": true
+  },
+  {
+    "file": "christian-catholic/june_13.png",
+    "month": 6,
+    "day": 13,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Anthony with baby Jesus",
+    "exists": true
+  },
+  {
+    "file": "june_14.png",
+    "month": 6,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an ice cream cone",
+    "exists": true
+  },
+  {
+    "file": "june_15.png",
+    "month": 6,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a dad turtle wearing a tie with a baby turtle",
+    "exists": true
+  },
+  {
+    "file": "india/june_15.png",
+    "month": 6,
+    "day": 15,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "monsoon rain and umbrella",
+    "exists": true
+  },
+  {
+    "file": "june_16.png",
+    "month": 6,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a dolphin",
+    "exists": true
+  },
+  {
+    "file": "june_17.png",
+    "month": 6,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an ocean sunset",
+    "exists": true
+  },
+  {
+    "file": "june_18.png",
+    "month": 6,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "summer clouds",
+    "exists": true
+  },
+  {
+    "file": "hindu/june_18.png",
+    "month": 6,
+    "day": 18,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a Hindu temple with a tall tower",
+    "exists": true
+  },
+  {
+    "file": "june_19.png",
+    "month": 6,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a hand holding a Juneteenth flag",
+    "exists": true
+  },
+  {
+    "file": "june_20.png",
+    "month": 6,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a whale",
+    "exists": true
+  },
+  {
+    "file": "june_21.png",
+    "month": 6,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pineapple",
+    "exists": true
+  },
+  {
+    "file": "june_22.png",
+    "month": 6,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "mangoes",
+    "exists": true
+  },
+  {
+    "file": "india/june_22.png",
+    "month": 6,
+    "day": 22,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "an auto-rickshaw (tuk-tuk)",
+    "exists": true
+  },
+  {
+    "file": "june_23.png",
+    "month": 6,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "coral reef",
+    "exists": true
+  },
+  {
+    "file": "june_24.png",
+    "month": 6,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "tropical flowers",
+    "exists": true
+  },
+  {
+    "file": "christian-catholic/june_24.png",
+    "month": 6,
+    "day": 24,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "John the Baptist by the river",
+    "exists": true
+  },
+  {
+    "file": "june_25.png",
+    "month": 6,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a hermit crab",
+    "exists": true
+  },
+  {
+    "file": "hindu/june_25.png",
+    "month": 6,
+    "day": 25,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a large Om symbol with leaves",
+    "exists": true
+  },
+  {
+    "file": "june_26.png",
+    "month": 6,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "sandcastles",
+    "exists": true
+  },
+  {
+    "file": "june_27.png",
+    "month": 6,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "seagulls",
+    "exists": true
+  },
+  {
+    "file": "june_28.png",
+    "month": 6,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an anchor",
+    "exists": true
+  },
+  {
+    "file": "india/june_28.png",
+    "month": 6,
+    "day": 28,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a cup of steaming chai",
+    "exists": true
+  },
+  {
+    "file": "june_29.png",
+    "month": 6,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a moonfish",
+    "exists": true
+  },
+  {
+    "file": "christian-catholic/june_29.png",
+    "month": 6,
+    "day": 29,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Peter with keys",
+    "exists": true
+  },
+  {
+    "file": "june_30.png",
+    "month": 6,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an aloha sunset",
+    "exists": true
+  },
+  {
+    "file": "july_01.png",
+    "month": 7,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an American flag",
+    "exists": true
+  },
+  {
+    "file": "july_02.png",
+    "month": 7,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "stars",
+    "exists": true
+  },
+  {
+    "file": "july_03.png",
+    "month": 7,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "fireworks",
+    "exists": true
+  },
+  {
+    "file": "hindu/july_03.png",
+    "month": 7,
+    "day": 3,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a gentle Indian cow with bells",
+    "exists": true
+  },
+  {
+    "file": "india/july_03.png",
+    "month": 7,
+    "day": 3,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a plate of samosas with chutney",
+    "exists": true
+  },
+  {
+    "file": "july_04.png",
+    "month": 7,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a 4th of July scene",
+    "exists": true
+  },
+  {
+    "file": "july_05.png",
+    "month": 7,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bald eagle",
+    "exists": true
+  },
+  {
+    "file": "july_06.png",
+    "month": 7,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a parade",
+    "exists": true
+  },
+  {
+    "file": "july_07.png",
+    "month": 7,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a watermelon",
+    "exists": true
+  },
+  {
+    "file": "india/july_07.png",
+    "month": 7,
+    "day": 7,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a stack of colorful Indian bangles",
+    "exists": false
+  },
+  {
+    "file": "july_08.png",
+    "month": 7,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a summer beach",
+    "exists": true
+  },
+  {
+    "file": "hindu/july_08.png",
+    "month": 7,
+    "day": 8,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a sacred conch shell",
+    "exists": false
+  },
+  {
+    "file": "july_09.png",
+    "month": 7,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "the hot July sun",
+    "exists": true
+  },
+  {
+    "file": "july_10.png",
+    "month": 7,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "big ocean waves",
+    "exists": true
+  },
+  {
+    "file": "india/july_10.png",
+    "month": 7,
+    "day": 10,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a decorated elephant",
+    "exists": true
+  },
+  {
+    "file": "july_11.png",
+    "month": 7,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "tropical fish",
+    "exists": true
+  },
+  {
+    "file": "july_12.png",
+    "month": 7,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sea turtle",
+    "exists": true
+  },
+  {
+    "file": "hindu/july_12.png",
+    "month": 7,
+    "day": 12,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a strand of prayer beads (mala)",
+    "exists": false
+  },
+  {
+    "file": "july_13.png",
+    "month": 7,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a jumping dolphin",
+    "exists": false
+  },
+  {
+    "file": "july_14.png",
+    "month": 7,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "seashells",
+    "exists": false
+  },
+  {
+    "file": "india/july_14.png",
+    "month": 7,
+    "day": 14,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a child doing yoga at sunrise",
+    "exists": true
+  },
+  {
+    "file": "july_15.png",
+    "month": 7,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a crab on the beach",
+    "exists": false
+  },
+  {
+    "file": "july_16.png",
+    "month": 7,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a turtle eating ice cream",
+    "exists": true
+  },
+  {
+    "file": "july_17.png",
+    "month": 7,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pineapple",
+    "exists": false
+  },
+  {
+    "file": "hindu/july_17.png",
+    "month": 7,
+    "day": 17,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Krishna and Radha together",
+    "exists": true
+  },
+  {
+    "file": "july_18.png",
+    "month": 7,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a flower lei",
+    "exists": false
+  },
+  {
+    "file": "india/july_18.png",
+    "month": 7,
+    "day": 18,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "hands with henna patterns",
+    "exists": true
+  },
+  {
+    "file": "july_19.png",
+    "month": 7,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a summer sunset",
+    "exists": false
+  },
+  {
+    "file": "july_20.png",
+    "month": 7,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a sandcastle",
+    "exists": false
+  },
+  {
+    "file": "july_21.png",
+    "month": 7,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a butterfly",
+    "exists": false
+  },
+  {
+    "file": "hindu/july_21.png",
+    "month": 7,
+    "day": 21,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a guru teaching a student",
+    "exists": false
+  },
+  {
+    "file": "july_22.png",
+    "month": 7,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a summer garden",
+    "exists": false
+  },
+  {
+    "file": "india/july_22.png",
+    "month": 7,
+    "day": 22,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a bowl of kheer with nuts and saffron",
+    "exists": false
+  },
+  {
+    "file": "july_23.png",
+    "month": 7,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "sunflowers",
+    "exists": false
+  },
+  {
+    "file": "july_24.png",
+    "month": 7,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "corn on the cob",
+    "exists": false
+  },
+  {
+    "file": "india/july_24.png",
+    "month": 7,
+    "day": 24,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "an Indian train in the countryside",
+    "exists": true
+  },
+  {
+    "file": "july_25.png",
+    "month": 7,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "berries",
+    "exists": false
+  },
+  {
+    "file": "hindu/july_25.png",
+    "month": 7,
+    "day": 25,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Nandi the sacred bull of Shiva",
+    "exists": false
+  },
+  {
+    "file": "july_26.png",
+    "month": 7,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a lemonade stand",
+    "exists": false
+  },
+  {
+    "file": "july_27.png",
+    "month": 7,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "kites in a blue sky",
+    "exists": false
+  },
+  {
+    "file": "july_28.png",
+    "month": 7,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "summer clouds",
+    "exists": false
+  },
+  {
+    "file": "hindu/july_28.png",
+    "month": 7,
+    "day": 28,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a family doing aarti with a lit lamp",
+    "exists": true
+  },
+  {
+    "file": "july_29.png",
+    "month": 7,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "water lilies",
+    "exists": false
+  },
+  {
+    "file": "hindu/july_29.png",
+    "month": 7,
+    "day": 29,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a big sacred banyan tree",
+    "exists": false
+  },
+  {
+    "file": "july_30.png",
+    "month": 7,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "fireflies at night",
+    "exists": false
+  },
+  {
+    "file": "july_31.png",
+    "month": 7,
+    "day": 31,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a summer fun scene",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/july_31.png",
+    "month": 7,
+    "day": 31,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Ignatius of Loyola",
+    "exists": false
+  },
+  {
+    "file": "india/july_31.png",
+    "month": 7,
+    "day": 31,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a child in a Bharatanatyam pose",
+    "exists": true
+  },
+  {
+    "file": "august_01.png",
+    "month": 8,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a backpack",
+    "exists": false
+  },
+  {
+    "file": "august_02.png",
+    "month": 8,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pencils",
+    "exists": false
+  },
+  {
+    "file": "august_03.png",
+    "month": 8,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "books",
+    "exists": false
+  },
+  {
+    "file": "august_04.png",
+    "month": 8,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an apple for the teacher",
+    "exists": false
+  },
+  {
+    "file": "august_05.png",
+    "month": 8,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a schoolhouse",
+    "exists": false
+  },
+  {
+    "file": "august_06.png",
+    "month": 8,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a school bus",
+    "exists": false
+  },
+  {
+    "file": "august_07.png",
+    "month": 8,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "crayons",
+    "exists": false
+  },
+  {
+    "file": "august_08.png",
+    "month": 8,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a ruler",
+    "exists": false
+  },
+  {
+    "file": "august_09.png",
+    "month": 8,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a last summer beach day",
+    "exists": false
+  },
+  {
+    "file": "hindu/august_09.png",
+    "month": 8,
+    "day": 9,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a sister tying a rakhi on her brother's wrist",
+    "exists": false
+  },
+  {
+    "file": "august_10.png",
+    "month": 8,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "the late summer sun",
+    "exists": false
+  },
+  {
+    "file": "august_11.png",
+    "month": 8,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "sunflowers",
+    "exists": false
+  },
+  {
+    "file": "august_12.png",
+    "month": 8,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a cornfield",
+    "exists": false
+  },
+  {
+    "file": "august_13.png",
+    "month": 8,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a butterfly",
+    "exists": false
+  },
+  {
+    "file": "august_14.png",
+    "month": 8,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a dragonfly",
+    "exists": false
+  },
+  {
+    "file": "august_15.png",
+    "month": 8,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a summer garden",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/august_15.png",
+    "month": 8,
+    "day": 15,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "the Assumption of Mary into heaven",
+    "exists": false
+  },
+  {
+    "file": "india/august_15.png",
+    "month": 8,
+    "day": 15,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "the Indian tricolor flag",
+    "exists": false
+  },
+  {
+    "file": "august_16.png",
+    "month": 8,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "fish in a pond",
+    "exists": false
+  },
+  {
+    "file": "hindu/august_16.png",
+    "month": 8,
+    "day": 16,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "baby Krishna in a swing",
+    "exists": false
+  },
+  {
+    "file": "august_17.png",
+    "month": 8,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a frog",
+    "exists": false
+  },
+  {
+    "file": "august_18.png",
+    "month": 8,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a watermelon",
+    "exists": false
+  },
+  {
+    "file": "august_19.png",
+    "month": 8,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "blueberries",
+    "exists": false
+  },
+  {
+    "file": "august_20.png",
+    "month": 8,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "peaches",
+    "exists": false
+  },
+  {
+    "file": "august_21.png",
+    "month": 8,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "late summer clouds",
+    "exists": false
+  },
+  {
+    "file": "august_22.png",
+    "month": 8,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "first falling leaves",
+    "exists": false
+  },
+  {
+    "file": "august_23.png",
+    "month": 8,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "acorns",
+    "exists": false
+  },
+  {
+    "file": "august_24.png",
+    "month": 8,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spider web with dew",
+    "exists": false
+  },
+  {
+    "file": "august_25.png",
+    "month": 8,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bee",
+    "exists": false
+  },
+  {
+    "file": "august_26.png",
+    "month": 8,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a grasshopper",
+    "exists": false
+  },
+  {
+    "file": "august_27.png",
+    "month": 8,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "school scissors",
+    "exists": false
+  },
+  {
+    "file": "august_28.png",
+    "month": 8,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a glue stick",
+    "exists": false
+  },
+  {
+    "file": "august_29.png",
+    "month": 8,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a notebook",
+    "exists": false
+  },
+  {
+    "file": "august_30.png",
+    "month": 8,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "friends at school",
+    "exists": false
+  },
+  {
+    "file": "august_31.png",
+    "month": 8,
+    "day": 31,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a summer memory",
+    "exists": false
+  },
+  {
+    "file": "september_01.png",
+    "month": 9,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "autumn leaves",
+    "exists": false
+  },
+  {
+    "file": "september_02.png",
+    "month": 9,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "acorns",
+    "exists": false
+  },
+  {
+    "file": "september_03.png",
+    "month": 9,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "apples on a tree",
+    "exists": false
+  },
+  {
+    "file": "september_04.png",
+    "month": 9,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a school scene",
+    "exists": false
+  },
+  {
+    "file": "september_05.png",
+    "month": 9,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a school bus",
+    "exists": false
+  },
+  {
+    "file": "india/september_05.png",
+    "month": 9,
+    "day": 5,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a teacher and students",
+    "exists": false
+  },
+  {
+    "file": "september_06.png",
+    "month": 9,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pencils and paper",
+    "exists": false
+  },
+  {
+    "file": "september_07.png",
+    "month": 9,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a squirrel with a nut",
+    "exists": false
+  },
+  {
+    "file": "hindu/september_07.png",
+    "month": 9,
+    "day": 7,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Ganesha the elephant god",
+    "exists": false
+  },
+  {
+    "file": "september_08.png",
+    "month": 9,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "mushrooms",
+    "exists": false
+  },
+  {
+    "file": "september_09.png",
+    "month": 9,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pears",
+    "exists": false
+  },
+  {
+    "file": "september_10.png",
+    "month": 9,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a harvest basket",
+    "exists": false
+  },
+  {
+    "file": "september_11.png",
+    "month": 9,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "corn",
+    "exists": false
+  },
+  {
+    "file": "september_12.png",
+    "month": 9,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spider and web",
+    "exists": false
+  },
+  {
+    "file": "september_13.png",
+    "month": 9,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an owl on a branch",
+    "exists": false
+  },
+  {
+    "file": "september_14.png",
+    "month": 9,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "sunflowers",
+    "exists": false
+  },
+  {
+    "file": "hindu/september_14.png",
+    "month": 9,
+    "day": 14,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Ganesha being carried in a procession",
+    "exists": false
+  },
+  {
+    "file": "september_15.png",
+    "month": 9,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pumpkins",
+    "exists": false
+  },
+  {
+    "file": "september_16.png",
+    "month": 9,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an autumn tree",
+    "exists": false
+  },
+  {
+    "file": "hindu/september_16.png",
+    "month": 9,
+    "day": 16,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Lord Ganesha",
+    "exists": false
+  },
+  {
+    "file": "september_17.png",
+    "month": 9,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "grapes",
+    "exists": false
+  },
+  {
+    "file": "september_18.png",
+    "month": 9,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a foggy morning",
+    "exists": false
+  },
+  {
+    "file": "september_19.png",
+    "month": 9,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a deer in the forest",
+    "exists": false
+  },
+  {
+    "file": "september_20.png",
+    "month": 9,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "berries on a branch",
+    "exists": false
+  },
+  {
+    "file": "september_21.png",
+    "month": 9,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bat at dusk",
+    "exists": false
+  },
+  {
+    "file": "september_22.png",
+    "month": 9,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a hayride",
+    "exists": false
+  },
+  {
+    "file": "september_23.png",
+    "month": 9,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a maple leaf",
+    "exists": false
+  },
+  {
+    "file": "september_24.png",
+    "month": 9,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pinecones",
+    "exists": false
+  },
+  {
+    "file": "september_25.png",
+    "month": 9,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "gourds",
+    "exists": false
+  },
+  {
+    "file": "september_26.png",
+    "month": 9,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a red wagon of apples",
+    "exists": false
+  },
+  {
+    "file": "september_27.png",
+    "month": 9,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a scarecrow",
+    "exists": false
+  },
+  {
+    "file": "september_28.png",
+    "month": 9,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a harvest moon",
+    "exists": false
+  },
+  {
+    "file": "september_29.png",
+    "month": 9,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a crow on a fence",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/september_29.png",
+    "month": 9,
+    "day": 29,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Michael the Archangel",
+    "exists": false
+  },
+  {
+    "file": "september_30.png",
+    "month": 9,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an autumn scene",
+    "exists": false
+  },
+  {
+    "file": "october_01.png",
+    "month": 10,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pumpkin",
+    "exists": false
+  },
+  {
+    "file": "october_02.png",
+    "month": 10,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "stars",
+    "exists": false
+  },
+  {
+    "file": "india/october_02.png",
+    "month": 10,
+    "day": 2,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "a spinning wheel (charkha)",
+    "exists": false
+  },
+  {
+    "file": "october_03.png",
+    "month": 10,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "autumn leaves",
+    "exists": false
+  },
+  {
+    "file": "october_04.png",
+    "month": 10,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a haystack",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/october_04.png",
+    "month": 10,
+    "day": 4,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "Saint Francis with animals",
+    "exists": false
+  },
+  {
+    "file": "october_05.png",
+    "month": 10,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an owl",
+    "exists": false
+  },
+  {
+    "file": "october_06.png",
+    "month": 10,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an apple tree",
+    "exists": false
+  },
+  {
+    "file": "october_07.png",
+    "month": 10,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a scarecrow",
+    "exists": false
+  },
+  {
+    "file": "october_08.png",
+    "month": 10,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a moon",
+    "exists": false
+  },
+  {
+    "file": "hindu/october_08.png",
+    "month": 10,
+    "day": 8,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a Ramayana scene",
+    "exists": false
+  },
+  {
+    "file": "october_09.png",
+    "month": 10,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "corn",
+    "exists": false
+  },
+  {
+    "file": "october_10.png",
+    "month": 10,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an autumn forest",
+    "exists": false
+  },
+  {
+    "file": "october_11.png",
+    "month": 10,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bat",
+    "exists": false
+  },
+  {
+    "file": "october_12.png",
+    "month": 10,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a spider web",
+    "exists": false
+  },
+  {
+    "file": "october_13.png",
+    "month": 10,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a harvest basket",
+    "exists": false
+  },
+  {
+    "file": "october_14.png",
+    "month": 10,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a diya lamp",
+    "exists": false
+  },
+  {
+    "file": "october_15.png",
+    "month": 10,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "Diwali lanterns",
+    "exists": false
+  },
+  {
+    "file": "hindu/october_15.png",
+    "month": 10,
+    "day": 15,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "the goddess Durga riding a lion",
+    "exists": false
+  },
+  {
+    "file": "october_16.png",
+    "month": 10,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Rangoli pattern",
+    "exists": false
+  },
+  {
+    "file": "october_17.png",
+    "month": 10,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a peacock",
+    "exists": false
+  },
+  {
+    "file": "october_18.png",
+    "month": 10,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "fireworks",
+    "exists": false
+  },
+  {
+    "file": "hindu/october_18.png",
+    "month": 10,
+    "day": 18,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "children dancing dandiya",
+    "exists": false
+  },
+  {
+    "file": "october_19.png",
+    "month": 10,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Ramayana scene",
+    "exists": false
+  },
+  {
+    "file": "october_20.png",
+    "month": 10,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "Diwali sweets",
+    "exists": false
+  },
+  {
+    "file": "october_21.png",
+    "month": 10,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "diyas",
+    "exists": false
+  },
+  {
+    "file": "hindu/october_21.png",
+    "month": 10,
+    "day": 21,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Rama defeating Ravana",
+    "exists": false
+  },
+  {
+    "file": "october_22.png",
+    "month": 10,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a unicorn",
+    "exists": true
+  },
+  {
+    "file": "october_23.png",
+    "month": 10,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a decorated elephant",
+    "exists": false
+  },
+  {
+    "file": "october_24.png",
+    "month": 10,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pumpkin patch",
+    "exists": false
+  },
+  {
+    "file": "october_25.png",
+    "month": 10,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Jack-o-lantern",
+    "exists": false
+  },
+  {
+    "file": "october_26.png",
+    "month": 10,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a witch hat",
+    "exists": false
+  },
+  {
+    "file": "october_27.png",
+    "month": 10,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "candy corn",
+    "exists": false
+  },
+  {
+    "file": "october_28.png",
+    "month": 10,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a ghost",
+    "exists": false
+  },
+  {
+    "file": "october_29.png",
+    "month": 10,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an autumn tree",
+    "exists": false
+  },
+  {
+    "file": "hindu/october_29.png",
+    "month": 10,
+    "day": 29,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Diwali diyas",
+    "exists": false
+  },
+  {
+    "file": "october_30.png",
+    "month": 10,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Halloween scene",
+    "exists": false
+  },
+  {
+    "file": "october_31.png",
+    "month": 10,
+    "day": 31,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Halloween night sky",
+    "exists": false
+  },
+  {
+    "file": "november_01.png",
+    "month": 11,
+    "day": 1,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a turkey",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/november_01.png",
+    "month": 11,
+    "day": 1,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "many saints in heaven",
+    "exists": false
+  },
+  {
+    "file": "november_02.png",
+    "month": 11,
+    "day": 2,
+    "year": 2027,
+    "source": "universal",
+    "subject": "falling leaves",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/november_02.png",
+    "month": 11,
+    "day": 2,
+    "year": 2027,
+    "source": "christian-catholic",
+    "subject": "a candle for the faithful departed",
+    "exists": false
+  },
+  {
+    "file": "november_03.png",
+    "month": 11,
+    "day": 3,
+    "year": 2027,
+    "source": "universal",
+    "subject": "All Saints Day scene",
+    "exists": false
+  },
+  {
+    "file": "november_04.png",
+    "month": 11,
+    "day": 4,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a thankful heart",
+    "exists": false
+  },
+  {
+    "file": "november_05.png",
+    "month": 11,
+    "day": 5,
+    "year": 2027,
+    "source": "universal",
+    "subject": "acorns and leaves",
+    "exists": false
+  },
+  {
+    "file": "november_06.png",
+    "month": 11,
+    "day": 6,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pumpkin pie",
+    "exists": false
+  },
+  {
+    "file": "november_07.png",
+    "month": 11,
+    "day": 7,
+    "year": 2027,
+    "source": "universal",
+    "subject": "Indian corn",
+    "exists": false
+  },
+  {
+    "file": "hindu/november_07.png",
+    "month": 11,
+    "day": 7,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "a colorful rangoli pattern",
+    "exists": false
+  },
+  {
+    "file": "november_08.png",
+    "month": 11,
+    "day": 8,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a harvest table",
+    "exists": false
+  },
+  {
+    "file": "hindu/november_08.png",
+    "month": 11,
+    "day": 8,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "diyas lit for Diwali",
+    "exists": false
+  },
+  {
+    "file": "november_09.png",
+    "month": 11,
+    "day": 9,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a deer in autumn",
+    "exists": false
+  },
+  {
+    "file": "hindu/november_09.png",
+    "month": 11,
+    "day": 9,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "the goddess Lakshmi",
+    "exists": false
+  },
+  {
+    "file": "november_10.png",
+    "month": 11,
+    "day": 10,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Thanksgiving candle",
+    "exists": false
+  },
+  {
+    "file": "hindu/november_10.png",
+    "month": 11,
+    "day": 10,
+    "year": 2027,
+    "source": "hindu",
+    "subject": "Diwali fireworks",
+    "exists": false
+  },
+  {
+    "file": "november_11.png",
+    "month": 11,
+    "day": 11,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a flag for Veterans Day",
+    "exists": false
+  },
+  {
+    "file": "november_12.png",
+    "month": 11,
+    "day": 12,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an owl in the leaves",
+    "exists": false
+  },
+  {
+    "file": "november_13.png",
+    "month": 11,
+    "day": 13,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an apple pie",
+    "exists": false
+  },
+  {
+    "file": "november_14.png",
+    "month": 11,
+    "day": 14,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a squirrel gathering nuts",
+    "exists": false
+  },
+  {
+    "file": "india/november_14.png",
+    "month": 11,
+    "day": 14,
+    "year": 2027,
+    "source": "region:india",
+    "subject": "happy children playing",
+    "exists": false
+  },
+  {
+    "file": "november_15.png",
+    "month": 11,
+    "day": 15,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a pumpkin",
+    "exists": false
+  },
+  {
+    "file": "november_16.png",
+    "month": 11,
+    "day": 16,
+    "year": 2027,
+    "source": "universal",
+    "subject": "pinecones",
+    "exists": false
+  },
+  {
+    "file": "november_17.png",
+    "month": 11,
+    "day": 17,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a loaf of bread",
+    "exists": false
+  },
+  {
+    "file": "november_18.png",
+    "month": 11,
+    "day": 18,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a family together",
+    "exists": false
+  },
+  {
+    "file": "november_19.png",
+    "month": 11,
+    "day": 19,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a maple tree",
+    "exists": false
+  },
+  {
+    "file": "november_20.png",
+    "month": 11,
+    "day": 20,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Thanksgiving feast",
+    "exists": false
+  },
+  {
+    "file": "november_21.png",
+    "month": 11,
+    "day": 21,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Pilgrim hat",
+    "exists": false
+  },
+  {
+    "file": "november_22.png",
+    "month": 11,
+    "day": 22,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a cornucopia",
+    "exists": false
+  },
+  {
+    "file": "november_23.png",
+    "month": 11,
+    "day": 23,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a covered wagon",
+    "exists": false
+  },
+  {
+    "file": "november_24.png",
+    "month": 11,
+    "day": 24,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Native American scene",
+    "exists": false
+  },
+  {
+    "file": "november_25.png",
+    "month": 11,
+    "day": 25,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an autumn forest",
+    "exists": false
+  },
+  {
+    "file": "november_26.png",
+    "month": 11,
+    "day": 26,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a star of gratitude",
+    "exists": false
+  },
+  {
+    "file": "november_27.png",
+    "month": 11,
+    "day": 27,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a Thanksgiving scene",
+    "exists": false
+  },
+  {
+    "file": "november_28.png",
+    "month": 11,
+    "day": 28,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a bare winter tree",
+    "exists": false
+  },
+  {
+    "file": "november_29.png",
+    "month": 11,
+    "day": 29,
+    "year": 2027,
+    "source": "universal",
+    "subject": "an Advent wreath",
+    "exists": false
+  },
+  {
+    "file": "november_30.png",
+    "month": 11,
+    "day": 30,
+    "year": 2027,
+    "source": "universal",
+    "subject": "a candle of hope",
+    "exists": false
+  }
+]
