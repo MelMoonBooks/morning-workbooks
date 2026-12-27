@@ -171,7 +171,7 @@ function GradePage1({ s }: { s: SampleSpec }) {
   return (
     <div style={PAGE}>
       <Header s={s} name="Friend" />
-      <div style={{ padding: "10px 16px", display: "flex", flexDirection: "column", gap: 10, flex: 1, minHeight: 0 }}>
+      <div style={{ padding: "10px 16px 18px", display: "flex", flexDirection: "column", gap: 10, flex: 1, minHeight: 0 }}>
         <div style={{ display: "flex", gap: 10, flex: 1, minHeight: 0 }}>
           <div style={{ ...BOX, flex: 1, display: "flex", flexDirection: "column", gap: 4 }}>
             <div style={LABEL_STYLE}>Trace today's sight words</div>
@@ -210,7 +210,6 @@ function GradePage1({ s }: { s: SampleSpec }) {
           </div>
         </div>
       </div>
-      <Footer s={s} />
     </div>
   );
 }
@@ -261,7 +260,7 @@ function PreKPage1({ s }: { s: SampleSpec }) {
   return (
     <div style={PAGE}>
       <Header s={s} name="Friend" />
-      <div style={{ padding: "10px 16px", display: "flex", flexDirection: "column", gap: 10, flex: 1, minHeight: 0 }}>
+      <div style={{ padding: "10px 16px 18px", display: "flex", flexDirection: "column", gap: 10, flex: 1, minHeight: 0 }}>
         <div style={{ display: "flex", gap: 10, flex: 1, minHeight: 0 }}>
           <div style={{ ...BOX, flex: 1 }}>
             <div style={LABEL_STYLE}>Trace the letter</div>
@@ -287,7 +286,6 @@ function PreKPage1({ s }: { s: SampleSpec }) {
           </div>
         </div>
       </div>
-      <Footer s={s} />
     </div>
   );
 }
