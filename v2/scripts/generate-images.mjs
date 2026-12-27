@@ -19,13 +19,14 @@ const limit = opt('limit') ? Number(opt('limit')) : Infinity;
 const only = opt('only')?.split(',');
 const force = args.includes('--force');
 // --custom "path/file.png=subject" (repeatable) makes one-off images outside the list
+// --list file.json reads a list of { file, subject, size? } instead (e.g. themed-images.json)
 const custom = args.flatMap((a, i) => a === '--custom' ? [args[i + 1]] : [])
   .map(c => { const [file, ...rest] = c.split('='); return { file, subject: rest.join('='), month: 0 }; });
 const SIZE = opt('size') || '1024x1024';
 const MODEL = opt('model') || 'gpt-image-2';
 const QUALITY = opt('quality') || 'medium';
 
-const RELIGIOUS = /\b(Mary|Jesus|Saint|angel|nativity|manger|Ganesha|Krishna|Rama|Sita|Hanuman|Durga|Lakshmi|Saraswati|Shiva|Nandi|Buddha|guru|wise men|tomb|Gabriel|Lady|God)\b/i;
+const RELIGIOUS = /\b(Mary|Jesus|Joseph|Saint|angel|nativity|manger|shepherd|Holy|bishop|nun|friar|monk|Noah|David|Jonah|Zacchaeus|Samaritan|Ganesha|Krishna|Rama|Sita|Hanuman|Durga|Lakshmi|Saraswati|Shiva|Parvati|Nandi|Vishnu|Vamana|Kurma|Matsya|Narasimha|Prahlad|Dhruva|Andal|Ayyappa|Murugan|Kartikeya|Arjuna|Nachiketa|Shabari|Sudama|Kaliya|Ganga|Buddha|guru|sage|wise men|tomb|Gabriel|Lady|God|temple)\b/i;
 
 function prompt(subject) {
   return [
@@ -38,7 +39,8 @@ function prompt(subject) {
   ].filter(Boolean).join(' ');
 }
 
-const list = (custom.length ? custom : JSON.parse(readFileSync(resolve(here, 'images-needed.json'), 'utf8')))
+const listFile = opt('list');
+const list = (custom.length ? custom : JSON.parse(readFileSync(listFile ? resolve(listFile) : resolve(here, 'images-needed.json'), 'utf8')))
   .filter(i => (only ? only.includes(i.file) : true))
   .filter(i => (month && !custom.length ? i.month === month : true))
   .filter(i => force || !existsSync(resolve(IMAGES_DIR, i.file)))
@@ -52,7 +54,7 @@ async function one(img) {
       const res = await fetch('https://api.openai.com/v1/images/generations', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${process.env.OPENAI_API_KEY || 'sk-proxy-placeholder'}` },
-        body: JSON.stringify({ model: MODEL, prompt: prompt(img.subject), size: SIZE, quality: QUALITY, n: 1 }),
+        body: JSON.stringify({ model: MODEL, prompt: prompt(img.subject), size: img.size || SIZE, quality: QUALITY, n: 1 }),
       });
       const body = await res.json();
       if (!res.ok) throw new Error(`${res.status} ${body.error?.message || JSON.stringify(body).slice(0, 200)}`);

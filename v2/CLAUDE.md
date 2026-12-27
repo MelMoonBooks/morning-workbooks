@@ -450,3 +450,35 @@ When writing new quotes for Jewish and Muslim traditions, use the same format as
 
 ## Session History Summary
 This project was built over approximately 15-20 Claude.ai chat sessions in one week (March 2026). The v1 app is functional and being used by the founder's children for real-world testing. V2 is a clean architectural rewrite designed for scale, multiple markets, and multiple product types.
+
+---
+
+## Themed two-page days (Dec 2026 →)
+
+Fully themed Catholic and Hindu days live in `src/content/themed/`
+(`catholic.ts`, `hindu.ts`, one `ThemedDay` per date, year-specific dates).
+Everything on both pages comes from that one entry: pictures, decodable
+story, questions, math, quote. Non-religious is hidden in the UI; the
+tradition picker offers Catholic, Hindu, or Catholic + Hindu (alternate by
+date; a `major` feast wins the day).
+
+- Pages: `products/morning-workbook/ThemedPages.tsx`. 1st grade = page 1 +
+  reading page; K = page 1 + big coloring page; Preschool/TK = letter page +
+  big coloring page. `WorksheetDay.tsx` picks themed vs. the old `DayPage`.
+- Stories: one sentence per line. Only the child's sight words
+  (`sightWords.ts`), decodable words at her level (short vowels, digraphs,
+  blends, silent-e, -s/-es; see `decodable.ts`), or the day's `storyWords`.
+  `{name}` in a story becomes the child's name. Check with
+  `npx -y tsx v2/scripts/check-stories.ts` (must say "all stories pass").
+- Traced words: `planPractice()` picks 3 words a day from that day's story,
+  never-practiced (rarest) first, then spaced reviews; words a parent added
+  on the site but no story uses yet get a trace-only slot every other day.
+- Images: `public/images/themed/{tradition}/{date}.png` and `{date}-full.png`.
+  `npx -y tsx v2/scripts/themed-images.ts`, then
+  `NODE_USE_ENV_PROXY=1 OPENAI_API_KEY=proxy-injected node v2/scripts/generate-images.mjs --list v2/scripts/themed-images.json`,
+  then `python3 v2/scripts/compress-images.py`.
+- Preview all themed days: `/?sample=1&grade=first&trad=both`.
+- Saved children (`shared/ChildProfiles.tsx`) live in the browser's
+  localStorage: settings, sight words, curriculum notes, and a
+  "Copy for Claude" summary used when writing the next month's stories.
+  Don't commit a child's real name into content; use `{name}`.

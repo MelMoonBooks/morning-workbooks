@@ -148,7 +148,7 @@ export function WriteBox({ size = 40 }: { size?: number }) {
 
 // ── SvgObject ──
 // Simple black-and-white SVG illustrations for math activities
-export type SvgObjectType = "apple" | "star" | "fish" | "sun" | "heart" | "flower" | "moon" | "cloud" | "pumpkin" | "bell" | "diya" | "candle" | "mango";
+export type SvgObjectType = "apple" | "star" | "fish" | "sun" | "heart" | "flower" | "moon" | "cloud" | "pumpkin" | "bell" | "diya" | "candle" | "mango" | "sheep" | "book";
 
 export function SvgObject({ type, size = 36 }: { type: SvgObjectType; size?: number }) {
   const shapes: Record<string, React.ReactNode> = {
@@ -157,6 +157,20 @@ export function SvgObject({ type, size = 36 }: { type: SvgObjectType; size?: num
         <rect x="13" y="18" width="10" height="22" rx="1.5"/>
         <path d="M18 18 L18 14"/>
         <path d="M18 4 Q23 10 18 14 Q13 10 18 4Z"/>
+      </g>
+    ),
+    sheep: (
+      <g stroke="#1f2937" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 18 Q10 12 16 12 Q18 8 23 10 Q28 8 30 13 Q35 14 33 20 Q35 26 29 27 Q26 30 21 28 Q16 30 13 26 Q8 24 12 18Z"/>
+        <ellipse cx="9" cy="19" rx="4" ry="3.2"/>
+        <circle cx="8" cy="18.5" r="0.8" fill="#1f2937"/>
+        <path d="M16 28 L16 35"/><path d="M28 27 L28 35"/>
+      </g>
+    ),
+    book: (
+      <g stroke="#1f2937" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M22 12 Q15 8 6 10 L6 34 Q15 32 22 36 Q29 32 38 34 L38 10 Q29 8 22 12Z"/>
+        <path d="M22 12 L22 36"/>
       </g>
     ),
     mango: (

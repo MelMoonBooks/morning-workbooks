@@ -11,6 +11,9 @@ import { coloringBooks } from './content/coloring-books';
 import ProfileModal from './shared/ProfileModal';
 import ContentDashboard from './ContentDashboard';
 import SampleDays from './products/morning-workbook/SampleDays';
+import { WorksheetDay, worksheetPages, worksheetImagePaths, isThemedDay } from './products/morning-workbook/WorksheetDay';
+import { ChildProfilesCard, newWordsOf, type ChildSettings } from './shared/ChildProfiles';
+import { FIRST_GRADE_WORDS } from './content/themed';
 import { colors, theme } from './shared/theme';
 import { ImageCacheContext } from './shared/ImageCache';
 
@@ -27,12 +30,17 @@ const isMonthAvailable = (m: number) => AVAILABLE_MONTHS.includes(m);
 const FIRST_AVAILABLE_MONTH = AVAILABLE_MONTHS[0] ?? 1;
 
 const TRADITIONS = [
-  { id: "universal",            label: "Non-religious" },
-  { id: "hindu",                label: "Hindu" },
-  { id: "christian-catholic",   label: "Catholic" },
-  // Protestant, Jewish and Muslim are turned off for now; their content
-  // files are kept in src/content/themes for later.
+  { id: "christian-catholic", label: "Catholic",          ids: ["christian-catholic"] },
+  { id: "hindu",              label: "Hindu",             ids: ["hindu"] },
+  { id: "both",               label: "Catholic + Hindu",  ids: ["christian-catholic", "hindu"] },
+  // Non-religious ("universal") is hidden while the Catholic and Hindu
+  // calendars are built out; Protestant, Jewish and Muslim are off too.
+  // Their content files are kept in src/content/themes for later.
 ];
+const traditionIds = (id: string) => TRADITIONS.find(t => t.id === id)?.ids ?? [id];
+const isTraditionSelected = (selected: string[], t: { ids: string[] }) =>
+  selected.length === t.ids.length && t.ids.every(x => selected.includes(x));
+const DEFAULT_TRADITIONS = ["christian-catholic", "hindu"];
 
 // Grade levels — replaces raw ages in the UI. Internally we still pass
 // the corresponding `age` to DayPage so the existing letter/math/coloring
@@ -223,6 +231,37 @@ function MonthDownloadCTA({
   );
 }
 
+// Renders worksheet pages one by one off-screen and adds each to the PDF as
+// its own Letter page (54pt margins, aspect ratio kept).
+async function addPagesToPdf(opts: {
+  pdf: any; html2canvas: any; ReactDOM: any; container: HTMLElement;
+  pages: React.ReactElement[]; imageCache: Record<string, string>; startsDocument: boolean; settleMs?: number;
+}) {
+  const { pdf, html2canvas, ReactDOM, container, pages, imageCache, startsDocument } = opts;
+  const margin = 54, contentW = 612 - margin * 2, contentH = 792 - margin * 2;
+  for (let i = 0; i < pages.length; i++) {
+    container.innerHTML = "";
+    const wrapper = document.createElement("div");
+    container.appendChild(wrapper);
+    const root = ReactDOM.createRoot(wrapper);
+    root.render(<ImageCacheContext.Provider value={imageCache}>{pages[i]}</ImageCacheContext.Provider>);
+    await new Promise(r => setTimeout(r, opts.settleMs ?? 300));
+    await Promise.all(Array.from(wrapper.querySelectorAll("img")).map(img =>
+      img.complete ? null : new Promise(res => { img.onload = res; img.onerror = res; })));
+    const canvas = await html2canvas(wrapper, {
+      scale: 2, useCORS: true, allowTaint: true,
+      backgroundColor: "#ffffff", width: 540, windowWidth: 600, logging: false,
+    });
+    const imgData = canvas.toDataURL("image/jpeg", 0.93);
+    let drawW = contentW;
+    let drawH = contentW * (canvas.height / canvas.width);
+    if (drawH > contentH) { drawH = contentH; drawW = contentH * (canvas.width / canvas.height); }
+    if (!(startsDocument && i === 0)) pdf.addPage();
+    pdf.addImage(imgData, "JPEG", margin + (contentW - drawW) / 2, margin, drawW, drawH);
+    root.unmount();
+  }
+}
+
 // ── Landing Page (no Clerk) ──
 function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
   const now = new Date();
@@ -243,14 +282,32 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
 
   const [month, setMonth] = useState(defaultMonthForToday);
   const [day, setDay]     = useState(defaultDayForToday);
-  const [year]            = useState(todayYear);
+  // A month earlier than this one means next year (e.g. January, seen in December)
+  const year = month < todayMonth ? todayYear + 1 : todayYear;
   const [grade, setGrade] = useState<string>("kindergarten");
   const age = gradeToAge(grade);  // derived for backward compat with DayPage/activities
-  const [traditions, setTraditions] = useState<string[]>(["universal"]);
+  const [traditions, setTraditions] = useState<string[]>(DEFAULT_TRADITIONS);
   const [regions, setRegions] = useState<string[]>(["us"]);
+  const [sightWords, setSightWords] = useState<string[]>(FIRST_GRADE_WORDS);
+  const [curriculumNotes, setCurriculumNotes] = useState("");
+  const newWords = useMemo(() => newWordsOf(sightWords), [sightWords]);
   const [showMonth, setShowMonth] = useState(false);
   const [showBirthdays, setShowBirthdays] = useState(false);
   const [birthdays, setBirthdays] = useState<Birthday[]>([]);
+
+  // Saved-child profile: the settings it remembers, and how to restore them
+  const childSettings: ChildSettings = useMemo(() => ({
+    childName, grade, traditions, regions, birthdays, sightWords, curriculumNotes,
+  }), [childName, grade, traditions, regions, birthdays, sightWords, curriculumNotes]);
+  const applyChildSettings = (p: Partial<ChildSettings>) => {
+    if (p.childName !== undefined) setChildName(p.childName);
+    if (p.grade !== undefined) setGrade(p.grade);
+    if (p.traditions !== undefined) setTraditions(p.traditions.filter(t => t !== "universal").length ? p.traditions.filter(t => t !== "universal") : DEFAULT_TRADITIONS);
+    if (p.regions !== undefined) setRegions(p.regions);
+    if (p.birthdays !== undefined) setBirthdays(p.birthdays);
+    if (p.sightWords !== undefined) setSightWords(p.sightWords);
+    if (p.curriculumNotes !== undefined) setCurriculumNotes(p.curriculumNotes);
+  };
 
   const addBirthday = () => {
     track("birthday_added");
@@ -306,7 +363,7 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
     // PDF with the same name/age/traditions/country/birthdays shown on screen.
     try {
       localStorage.setItem("pendingMonthPDF", JSON.stringify({
-        name: childName, age, month: dlMonth, year: dlYear, traditions, regions, birthdays,
+        name: childName, age, month: dlMonth, year: dlYear, traditions, regions, birthdays, sightWords, newWords,
         timestamp: Date.now(),
       }));
     } catch (e) {
@@ -320,7 +377,7 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
   // Always exactly one selected (default "universal" / Non-religious).
   const toggleTradition = (id: string) => {
     track("tradition_toggled", { tradition: id, action: "select" });
-    setTraditions([id]);
+    setTraditions(traditionIds(id));
   };
 
   // Multi-select up to 2 (for diaspora families: home country + origin country).
@@ -413,46 +470,19 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
         if (b64) { imageCache[key] = b64; break; }
       }
 
+      const dayProps = { day, month, year, childName, traditions, region: regions, age, birthdays, sightWords, newWords };
+      for (const path of worksheetImagePaths(dayProps)) {
+        const b64 = await fetchBase64(`/images/${path}`);
+        if (b64) imageCache[path.replace(/\.png$/, "")] = b64;
+      }
+
       setPdfProgress(50);
       const pdf = new jsPDF({ orientation: "portrait", unit: "pt", format: [612, 792] });
-      const margin = 54;
-      const contentW = 612 - margin * 2;
-      const contentH = 792 - margin * 2;
       const container = document.createElement("div");
       container.style.cssText = "position:fixed;left:-9999px;top:0;width:540px;background:white;z-index:-1;";
       document.body.appendChild(container);
-      const wrapper = document.createElement("div");
-      container.appendChild(wrapper);
-      await new Promise<void>(resolve => {
-        const root = ReactDOM.createRoot(wrapper);
-        root.render(
-          React2.createElement(ImageCacheContext.Provider, { value: imageCache },
-            React2.createElement(DayPage, { day, month, year, childName, traditions, region: regions, age, birthdays })
-          )
-        );
-        setTimeout(resolve, 300);
-      });
-      setPdfProgress(80);
-      const canvas = await html2canvas(wrapper, {
-        scale: 2, useCORS: true, allowTaint: true,
-        backgroundColor: "#ffffff", width: 540, windowWidth: 600, logging: false,
-      });
-      const imgData = canvas.toDataURL("image/jpeg", 0.93);
-      // Preserve aspect ratio — if worksheet would be taller than the page,
-      // scale BOTH dimensions down (don't just cap height, which squishes).
-      const aspectW = canvas.width;
-      const aspectH = canvas.height;
-      const widthIfFullWidth = contentW;
-      const heightIfFullWidth = contentW * (aspectH / aspectW);
-      let drawW = widthIfFullWidth;
-      let drawH = heightIfFullWidth;
-      if (heightIfFullWidth > contentH) {
-        drawH = contentH;
-        drawW = contentH * (aspectW / aspectH);
-      }
-      // Center horizontally if scaled-down width is less than contentW
-      const xOffset = margin + (contentW - drawW) / 2;
-      pdf.addImage(imgData, "JPEG", xOffset, margin, drawW, drawH);
+      setPdfProgress(70);
+      await addPagesToPdf({ pdf, html2canvas, ReactDOM, container, pages: worksheetPages(dayProps), imageCache, startsDocument: true });
       document.body.removeChild(container);
       setPdfProgress(null);
       const safeName = (childName || "MorningWork").replace(/[^a-zA-Z0-9]/g, "");
@@ -539,6 +569,8 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
 
       {/* Controls */}
       <section style={{ position: "relative", zIndex: 1, maxWidth: 800, margin: "0 auto", padding: "0 24px 16px" }}>
+        <ChildProfilesCard value={childSettings} onChange={applyChildSettings}
+          ui={{ text: theme.textPrimary, muted: theme.textMuted, faint: theme.textPlaceholder, border: theme.cardBorder, card: theme.cardBg, accent: theme.pillActive, accentText: theme.buttonText }} />
         <div style={{ background: theme.cardBg, borderRadius: 12, border: `1.5px solid ${theme.cardBorder}`, padding: 20, marginBottom: 16, boxShadow: "0 2px 8px rgba(0,0,0,0.04)" }}>
           <div style={{ fontSize: 13, fontWeight: "bold", color: theme.textPrimary, marginBottom: 2, textTransform: "uppercase", letterSpacing: 0.8 }}>Customize the preview</div>
           <div style={{ fontSize: 11, color: theme.textPlaceholder, marginBottom: 4, fontStyle: "italic" }}>Try different combinations to see how the worksheet adapts.</div>
@@ -612,10 +644,10 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
             </div>
           </div>
           <div style={{ marginTop: 12 }}>
-            <div style={{ fontSize: 10, fontWeight: "bold", color: theme.textMuted, marginBottom: 4 }}>TRADITION <span style={{ fontWeight: "normal", color: theme.textPlaceholder }}>(pick one)</span></div>
+            <div style={{ fontSize: 10, fontWeight: "bold", color: theme.textMuted, marginBottom: 4 }}>TRADITION <span style={{ fontWeight: "normal", color: theme.textPlaceholder }}>(both alternate by day; big feasts win the day)</span></div>
             <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
               {TRADITIONS.map(t => {
-                const selected = traditions.includes(t.id);
+                const selected = isTraditionSelected(traditions, t);
                 return (
                   <button key={t.id} onClick={() => toggleTradition(t.id)} style={{ padding: "6px 12px", borderRadius: 7, cursor: "pointer", fontSize: 12, fontWeight: "bold",
                     border: `2px solid ${selected ? theme.pillActive : theme.pillInactive}`, background: selected ? theme.pillActive : theme.cardBg, color: selected ? theme.buttonText : theme.textPrimary }}>{t.label}</button>
@@ -683,9 +715,7 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
 
         {/* DayPage — fixed native width 540, scales proportionally on narrow screens */}
         <ScaledWorksheet>
-          <div style={{ boxShadow: "0 4px 20px rgba(0,0,0,0.08)", borderRadius: 8, overflow: "hidden" }}>
-            <DayPage day={day} month={month} year={year} childName={childName} traditions={traditions} region={regions} age={age} birthdays={birthdays} />
-          </div>
+          <WorksheetDay day={day} month={month} year={year} childName={childName} traditions={traditions} region={regions} age={age} birthdays={birthdays} sightWords={sightWords} newWords={newWords} />
         </ScaledWorksheet>
         <div style={{ textAlign: "center", padding: "20px 0 8px" }}>
           <button onClick={handleDownloadDayPDF} disabled={pdfProgress !== null}
@@ -766,9 +796,7 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
                           — DAY {d} —
                         </div>
                         <ScaledWorksheet>
-                          <div style={{ boxShadow: "0 4px 20px rgba(0,0,0,0.08)", borderRadius: 8, overflow: "hidden" }}>
-                            <DayPage day={d} month={month} year={year} childName={childName} traditions={traditions} region={regions} age={age} birthdays={birthdays} />
-                          </div>
+                          <WorksheetDay day={d} month={month} year={year} childName={childName} traditions={traditions} region={regions} age={age} birthdays={birthdays} sightWords={sightWords} newWords={newWords} />
                         </ScaledWorksheet>
                       </div>
                     ))}
@@ -792,9 +820,7 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
                               — DAY {d} —
                             </div>
                             <ScaledWorksheet>
-                              <div style={{ boxShadow: "0 4px 20px rgba(0,0,0,0.08)", borderRadius: 8, overflow: "hidden" }}>
-                                <DayPage day={d} month={altMonthProps.altMonthNum!} year={altMonthProps.altYear!} childName={childName} traditions={traditions} region={regions} age={age} birthdays={birthdays} />
-                              </div>
+                              <WorksheetDay day={d} month={altMonthProps.altMonthNum!} year={altMonthProps.altYear!} childName={childName} traditions={traditions} region={regions} age={age} birthdays={birthdays} sightWords={sightWords} newWords={newWords} />
                             </ScaledWorksheet>
                           </div>
                         ))}
@@ -1157,6 +1183,7 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
   const [order, setOrder] = useState<{
     name: string; age: number; month: number; year: number;
     traditions: string[]; regions: string[]; birthdays: Birthday[];
+    sightWords?: string[]; newWords?: string[];
   } | null>(null);
   const [pdfProgress, setPdfProgress] = useState<number | null>(null);
   const [hasDownloaded, setHasDownloaded] = useState(false);
@@ -1167,7 +1194,7 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
   // (or pick a different month)
   const [editName, setEditName] = useState("");
   const [editAge, setEditAge] = useState(5);
-  const [editTraditions, setEditTraditions] = useState<string[]>(["universal"]);
+  const [editTraditions, setEditTraditions] = useState<string[]>(DEFAULT_TRADITIONS);
   const [editRegions, setEditRegions] = useState<string[]>(["us"]);
   const [editBirthdays, setEditBirthdays] = useState<Birthday[]>([]);
   const [editMonth, setEditMonth] = useState(1);
@@ -1181,7 +1208,7 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
         setOrder(parsed);
         setEditName(parsed.name || "");
         setEditAge(parsed.age || 5);
-        setEditTraditions(parsed.traditions || ["universal"]);
+        setEditTraditions((parsed.traditions || []).filter((t: string) => t !== "universal").length ? parsed.traditions.filter((t: string) => t !== "universal") : DEFAULT_TRADITIONS);
         setEditRegions(parsed.regions || ["us"]);
         setEditBirthdays(parsed.birthdays || []);
         setEditMonth(parsed.month || new Date().getMonth() + 1);
@@ -1201,7 +1228,7 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
         // We'll still let them generate a PDF, just with defaults.
         setOrder({
           name: "", age: 5, month: new Date().getMonth() + 1, year: new Date().getFullYear(),
-          traditions: ["universal"], regions: ["us"], birthdays: [],
+          traditions: DEFAULT_TRADITIONS, regions: ["us"], birthdays: [],
         });
         track("paid_success_direct_visit");
       }
@@ -1222,8 +1249,9 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
   const generateMonthPDF = async (data: {
     name: string; age: number; month: number; year: number;
     traditions: string[]; regions: string[]; birthdays: Birthday[];
+    sightWords?: string[]; newWords?: string[];
   }, isRegen: boolean) => {
-    const { name, age, month, year, traditions, regions, birthdays } = data;
+    const { name, age, month, year, traditions, regions, birthdays, sightWords, newWords } = data;
     const monthName = MONTH_NAMES[month - 1];
     const daysInMonth = new Date(year, month, 0).getDate();
 
@@ -1276,13 +1304,13 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
           const b64 = await fetchBase64(`/images/${key}.png`);
           if (b64) { imageCache[key] = b64; break; }
         }
+        for (const path of worksheetImagePaths({ day: d, month, year, childName: name, traditions, region: regions, age })) {
+          const b64 = await fetchBase64(`/images/${path}`);
+          if (b64) imageCache[path.replace(/\.png$/, "")] = b64;
+        }
       }
 
       const pdf = new jsPDF({ orientation: "portrait", unit: "pt", format: [612, 792] });
-      const margin = 54;
-      const contentW = 612 - margin * 2;
-      const contentH = 792 - margin * 2;
-
       const container = document.createElement("div");
       container.style.cssText = "position:fixed;left:-9999px;top:0;width:540px;background:white;z-index:-1;";
       document.body.appendChild(container);
@@ -1290,40 +1318,10 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
       for (let d = 1; d <= daysInMonth; d++) {
         // Progress: 10% setup + 85% rendering + 5% finalizing
         setPdfProgress(10 + Math.round((d / daysInMonth) * 85));
-
-        const wrapper = document.createElement("div");
-        container.innerHTML = "";
-        container.appendChild(wrapper);
-
-        await new Promise<void>(resolve => {
-          const root = ReactDOM.createRoot(wrapper);
-          root.render(
-            React2.createElement(ImageCacheContext.Provider, { value: imageCache },
-              React2.createElement(DayPage, {
-                day: d, month, year, childName: name, traditions, region: regions, age, birthdays,
-              })
-            )
-          );
-          setTimeout(resolve, 250);
+        const pages = worksheetPages({
+          day: d, month, year, childName: name, traditions, region: regions, age, birthdays, sightWords, newWords,
         });
-
-        const canvas = await html2canvas(wrapper, {
-          scale: 2, useCORS: true, allowTaint: true,
-          backgroundColor: "#ffffff", width: 540, windowWidth: 600, logging: false,
-        });
-        const imgData = canvas.toDataURL("image/jpeg", 0.93);
-        // Preserve aspect ratio (don't squish vertically when content is tall)
-        const aspectW = canvas.width;
-        const aspectH = canvas.height;
-        let drawW = contentW;
-        let drawH = contentW * (aspectH / aspectW);
-        if (drawH > contentH) {
-          drawH = contentH;
-          drawW = contentH * (aspectW / aspectH);
-        }
-        const xOffset = margin + (contentW - drawW) / 2;
-        if (d > 1) pdf.addPage();
-        pdf.addImage(imgData, "JPEG", xOffset, margin, drawW, drawH);
+        await addPagesToPdf({ pdf, html2canvas, ReactDOM, container, pages, imageCache, startsDocument: d === 1, settleMs: 250 });
       }
 
       document.body.removeChild(container);
@@ -1361,12 +1359,13 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
     generateMonthPDF({
       name: editName, age: editAge, month: editMonth, year: editYear,
       traditions: editTraditions, regions: editRegions, birthdays: editBirthdays,
+      sightWords: order.sightWords, newWords: order.newWords,
     }, true);
   };
 
   // Single-select tradition (match landing page Option B model)
   const toggleEditTradition = (id: string) => {
-    setEditTraditions([id]);
+    setEditTraditions(traditionIds(id));
   };
   // Multi-select regions, capped at 2
   const toggleEditRegion = (id: string) => {
@@ -1545,7 +1544,7 @@ function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void })
             <div style={{ fontSize: 10, fontWeight: "bold", color: theme.textMuted, marginBottom: 4 }}>TRADITIONS</div>
             <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
               {TRADITIONS.map(t => {
-                const selected = editTraditions.includes(t.id);
+                const selected = isTraditionSelected(editTraditions, t);
                 return (
                   <button key={t.id} onClick={() => toggleEditTradition(t.id)} style={{
                     padding: "6px 12px", borderRadius: 7, cursor: "pointer",
