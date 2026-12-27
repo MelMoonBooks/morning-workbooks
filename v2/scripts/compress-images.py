@@ -1,4 +1,4 @@
-"""Shrinks coloring images in public/images: grayscale, max 1000px, optimized PNG.
+"""Shrinks coloring images in public/images: grayscale, max 1000px (1500px tall for full-page portraits), optimized PNG.
 
     python3 v2/scripts/compress-images.py [files...]   (no args = every image over 400 KB)
 """
@@ -14,7 +14,8 @@ for rel in files:
     path = os.path.join(ROOT, rel)
     before += os.path.getsize(path)
     im = Image.open(path).convert('L')
-    im.thumbnail((1000, 1000), Image.LANCZOS)
+    # full-page pictures (portrait) keep more pixels so they print crisply
+    im.thumbnail((1000, 1500) if im.height > im.width else (1000, 1000), Image.LANCZOS)
     # Push near-white to white and near-black to black for crisp printing
     im = im.point(lambda v: 255 if v > 235 else (0 if v < 40 else v))
     im.save(path, optimize=True)

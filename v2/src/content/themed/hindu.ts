@@ -167,7 +167,7 @@ export const hinduDays: ThemedDay[] = [
     questions: ["Who was the pal of Ganesha?", "Was the mouse big?"],
     wordProblem: "Ganesha had 7 sweets. He gave 2 to his mouse. How many are left?",
     mathIcon: "heart", tenFrame: 7, add: [2, 5], preKCount: 2,
-    quote: "Before you begin anything, remember Ganesha, the remover of obstacles.", quoteRef: "Hindu prayer tradition",
+    quote: "O Ganesha, with curved trunk and mighty body, remove the obstacles from all my work, always.", quoteRef: "Vakratunda prayer",
   },
   {
     date: "2027-01-03",
@@ -352,7 +352,7 @@ export const hinduDays: ThemedDay[] = [
     questions: ["Who was lost?", "Who did a big jump?"],
     wordProblem: "Hanuman saw 4 big fish and 3 little fish. How many fish?",
     mathIcon: "fish", tenFrame: 7, add: [4, 3], preKCount: 3,
-    quote: "The one who is steady and patient wins in the end.", quoteRef: "Bhagavad Gita 2.15 (adapted)",
+    quote: "Wise, good and very clever, always eager to do Rama's work.", quoteRef: "Hanuman Chalisa 7",
   },
   {
     date: "2027-01-11",
@@ -375,7 +375,7 @@ export const hinduDays: ThemedDay[] = [
     questions: ["Who was hurt?", "What did Hanuman get?"],
     wordProblem: "There were 9 plants on the hill. Hanuman used 1. How many were left?",
     mathIcon: "flower", tenFrame: 9, add: [6, 1], preKCount: 2,
-    quote: "Strength comes from a pure and loving heart.", quoteRef: "Swami Vivekananda",
+    quote: "Strength is life; weakness is death.", quoteRef: "Swami Vivekananda",
   },
   {
     date: "2027-01-12",
@@ -425,7 +425,7 @@ export const hinduDays: ThemedDay[] = [
   },
   {
     date: "2027-01-14", major: true,
-    blurb: "Happy Makar Sankranti and Pongal! We thank the Sun for the harvest. Rice and milk boil over in a pot for good luck.",
+    blurb: "It is harvest festival time: Makar Sankranti and Pongal! We thank the Sun for the harvest. Rice and milk boil over in a pot for good luck.",
     picture: "a Pongal pot boiling over with sugarcane beside it",
     instruction: "Color the Pongal pot!",
     fullTitle: "Pongalo Pongal!",
@@ -448,7 +448,7 @@ export const hinduDays: ThemedDay[] = [
   },
   {
     date: "2027-01-15", major: true,
-    blurb: "Kites fill the sky for Makar Sankranti! Today is also Mattu Pongal, when families thank and decorate their cows.",
+    blurb: "Kites fill the sky for Makar Sankranti! After Pongal comes Mattu Pongal, when families thank and decorate their cows.",
     picture: "a kite flying high",
     instruction: "Color the kite!",
     fullTitle: "Kites for Sankranti",
@@ -628,7 +628,7 @@ export const hinduDays: ThemedDay[] = [
     questions: ["Who was the big king?", "What did Vamana want?"],
     wordProblem: "Vamana took 3 steps. Then his friend took 3 steps. How many steps?",
     mathIcon: "star", tenFrame: 3, add: [3, 3], preKCount: 3,
-    quote: "Wherever there is goodness, there is victory.", quoteRef: "Bhagavad Gita 18.78 (adapted)",
+    quote: "Where there is dharma, there is victory.", quoteRef: "Mahabharata",
   },
   {
     date: "2027-01-23",
@@ -797,7 +797,7 @@ export const hinduDays: ThemedDay[] = [
     picture: "a spinning wheel (charkha)",
     instruction: "Color Gandhi's spinning wheel!",
     fullTitle: "Gandhi's way of peace",
-    fullPicture: "Mahatma Gandhi walking with a walking stick, children walking beside him holding hands, a spinning wheel nearby",
+    fullPicture: "a big spinning wheel (charkha) with a ball of thread, a pair of round glasses and a walking stick resting beside it, a peace dove flying above and flowers around",
     preKLetter: "P", preKWord: "peace",
     storyTitle: "Gandhi", storyWords: ["Gandhi", "India", "wheel"],
     story: [
