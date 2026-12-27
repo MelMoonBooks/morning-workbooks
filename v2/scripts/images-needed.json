@@ -6,7 +6,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a Christmas tree",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_02.png",
@@ -15,7 +15,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a star",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_03.png",
@@ -23,7 +23,16 @@
     "day": 3,
     "year": 2026,
     "source": "universal",
-    "subject": "an angel",
+    "subject": "a house with holiday lights",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_03.png",
+    "month": 12,
+    "day": 3,
+    "year": 2026,
+    "source": "christian-catholic",
+    "subject": "an angel bringing good news",
     "exists": false
   },
   {
@@ -33,7 +42,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a candle",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_05.png",
@@ -42,7 +51,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a bell",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_06.png",
@@ -51,7 +60,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a wreath",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_07.png",
@@ -60,7 +69,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a stocking",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_08.png",
@@ -69,7 +78,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a snowflake",
-    "exists": false
+    "exists": true
   },
   {
     "file": "christian-catholic/december_08.png",
@@ -78,7 +87,7 @@
     "year": 2026,
     "source": "christian-catholic",
     "subject": "Mary in white robes — Immaculate Conception",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_09.png",
@@ -87,7 +96,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a snowman",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_10.png",
@@ -96,7 +105,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a starry sky",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_11.png",
@@ -105,7 +114,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a gingerbread house",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_12.png",
@@ -114,7 +123,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a reindeer",
-    "exists": false
+    "exists": true
   },
   {
     "file": "christian-catholic/december_12.png",
@@ -123,7 +132,7 @@
     "year": 2026,
     "source": "christian-catholic",
     "subject": "Our Lady of Guadalupe with roses",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_13.png",
@@ -131,7 +140,7 @@
     "day": 13,
     "year": 2026,
     "source": "universal",
-    "subject": "the manger scene",
+    "subject": "a snowy pine forest",
     "exists": false
   },
   {
@@ -141,7 +150,7 @@
     "year": 2026,
     "source": "christian-catholic",
     "subject": "Saint Lucy with candles",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_14.png",
@@ -150,7 +159,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a gift",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_15.png",
@@ -159,7 +168,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a candy cane",
-    "exists": false
+    "exists": true
   },
   {
     "file": "india/december_15.png",
@@ -168,7 +177,7 @@
     "year": 2026,
     "source": "region:india",
     "subject": "a cup of chai",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_16.png",
@@ -177,7 +186,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a dove",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_17.png",
@@ -185,6 +194,15 @@
     "day": 17,
     "year": 2026,
     "source": "universal",
+    "subject": "a pair of ice skates",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_17.png",
+    "month": 12,
+    "day": 17,
+    "year": 2026,
+    "source": "christian-catholic",
     "subject": "a shepherd and sheep",
     "exists": false
   },
@@ -195,7 +213,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "Christmas cookies",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_19.png",
@@ -203,6 +221,15 @@
     "day": 19,
     "year": 2026,
     "source": "universal",
+    "subject": "a glowing winter lantern",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_19.png",
+    "month": 12,
+    "day": 19,
+    "year": 2026,
+    "source": "christian-catholic",
     "subject": "the star of Bethlehem",
     "exists": false
   },
@@ -213,7 +240,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a sleigh",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_21.png",
@@ -221,6 +248,15 @@
     "day": 21,
     "year": 2026,
     "source": "universal",
+    "subject": "the moon and stars over snowy hills on the longest night of the year",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_21.png",
+    "month": 12,
+    "day": 21,
+    "year": 2026,
+    "source": "christian-catholic",
     "subject": "the three wise men",
     "exists": false
   },
@@ -231,7 +267,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "holly berries",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_23.png",
@@ -239,7 +275,16 @@
     "day": 23,
     "year": 2026,
     "source": "universal",
-    "subject": "baby Jesus",
+    "subject": "a cozy fireplace with stockings",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_23.png",
+    "month": 12,
+    "day": 23,
+    "year": 2026,
+    "source": "christian-catholic",
+    "subject": "baby Jesus in the manger",
     "exists": false
   },
   {
@@ -249,7 +294,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a Christmas Eve sky",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_25.png",
@@ -257,6 +302,15 @@
     "day": 25,
     "year": 2026,
     "source": "universal",
+    "subject": "presents under a Christmas tree",
+    "exists": false
+  },
+  {
+    "file": "christian-catholic/december_25.png",
+    "month": 12,
+    "day": 25,
+    "year": 2026,
+    "source": "christian-catholic",
     "subject": "the nativity",
     "exists": false
   },
@@ -267,7 +321,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a winter bird",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_27.png",
@@ -276,7 +330,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a snowy village",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_28.png",
@@ -285,7 +339,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "fireworks",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_29.png",
@@ -294,7 +348,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a Christmas scene",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_30.png",
@@ -303,7 +357,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a New Year's scene",
-    "exists": false
+    "exists": true
   },
   {
     "file": "december_31.png",
@@ -312,7 +366,7 @@
     "year": 2026,
     "source": "universal",
     "subject": "a peace dove",
-    "exists": false
+    "exists": true
   },
   {
     "file": "january_01.png",

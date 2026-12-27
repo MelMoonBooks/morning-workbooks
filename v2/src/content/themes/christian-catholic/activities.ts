@@ -48,8 +48,13 @@ export const christianCatholicActivities: ActivityMap = {
   "11-2": { word: "candle",   subject: "a candle for the faithful departed", instruction: "Color the candle for All Souls Day!",         colorWord: "white",  tags: ["catholic", "all-souls"] },
 
   // ── December ──
+  "12-3":  { word: "angel",   subject: "an angel bringing good news", instruction: "Color the angel!",                                   colorWord: "white",  tags: ["catholic", "advent"] },
   "12-8":  { word: "Mary",    subject: "Mary in white robes — Immaculate Conception", instruction: "Color Mary, full of grace!",         colorWord: "blue",   tags: ["catholic", "immaculate-conception"] },
   "12-12": { word: "Guadalupe", subject: "Our Lady of Guadalupe with roses", instruction: "Color Our Lady of Guadalupe and her roses!",  colorWord: "red",    tags: ["catholic", "guadalupe"] },
   "12-13": { word: "Lucy",    subject: "Saint Lucy with candles",     instruction: "Color Saint Lucy with the candles!",                 colorWord: "yellow", tags: ["catholic", "st-lucy"] },
+  "12-17": { word: "sheep",   subject: "a shepherd and sheep",        instruction: "Color the shepherd and his sheep!",                  colorWord: "white",  tags: ["catholic", "advent"] },
+  "12-19": { word: "star",    subject: "the star of Bethlehem",       instruction: "Color the star of Bethlehem yellow!",                colorWord: "yellow", tags: ["catholic", "advent"] },
+  "12-21": { word: "wisemen", subject: "the three wise men",          instruction: "Color the three wise men!",                          colorWord: "gold",   tags: ["catholic", "advent"] },
+  "12-23": { word: "Jesus",   subject: "baby Jesus in the manger",    instruction: "Color baby Jesus in the manger!",                    colorWord: "gold",   tags: ["catholic", "advent"] },
   "12-25": { word: "Jesus",   subject: "the Holy Family in the stable", instruction: "Color the Holy Family — baby Jesus, Mary, and Joseph!", colorWord: "gold", tags: ["catholic", "christmas"] },
 };
