@@ -566,22 +566,12 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
         zIndex: 0,
       }} />
 
-      {/* Nav — white background so the logo's own white background (current
-          PNG is not transparent) blends in seamlessly. */}
-      <nav style={{ position: "relative", zIndex: 2, display: "flex", justifyContent: "center", alignItems: "center", padding: "16px 24px", background: "white" }}>
-        <img
-          src="/logo.png"
-          alt="Melmoon Books"
-          style={{ height: 140, width: "auto", display: "block", maxWidth: "95vw", objectFit: "contain" }}
-          onError={(e) => {
-            const img = e.currentTarget as HTMLImageElement;
-            img.style.display = "none";
-            const fallback = document.createElement("div");
-            fallback.textContent = "Melmoon Books";
-            fallback.style.cssText = `font-size: 32px; font-weight: 600; color: ${theme.textPrimary}; font-family: 'Cormorant Garamond', Georgia, serif; letter-spacing: 0.5px;`;
-            img.parentElement?.appendChild(fallback);
-          }}
-        />
+      {/* Nav — brand name as plain text while a new logo is designed.
+          The old logo image is still in public/logo.png if it is needed again. */}
+      <nav style={{ position: "relative", zIndex: 2, display: "flex", justifyContent: "center", alignItems: "center", padding: "20px 24px", background: "white" }}>
+        <div style={{ fontSize: 26, fontWeight: 600, color: theme.textPrimary, letterSpacing: 0.3 }}>
+          Melmoon Books
+        </div>
       </nav>
 
       {/* Hero */}
