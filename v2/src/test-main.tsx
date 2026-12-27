@@ -10,6 +10,7 @@ import { Birthday, ChildProfile } from './content/types';
 import { coloringBooks } from './content/coloring-books';
 import ProfileModal from './shared/ProfileModal';
 import ContentDashboard from './ContentDashboard';
+import SampleDays from './products/morning-workbook/SampleDays';
 import { colors, theme } from './shared/theme';
 import { ImageCacheContext } from './shared/ImageCache';
 
@@ -1606,6 +1607,7 @@ function TestApp() {
     setView("landing");
   };
 
+  if (new URLSearchParams(window.location.search).has("sample")) return <SampleDays />;
   if (view === "month-download") return <MonthDownloadPage onBackToLanding={goToLanding} />;
   if (view === "dashboard") return <ContentDashboard onBack={() => setView("workbook")} />;
   if (view === "workbook") return <TestWorkbook onSwitch={() => setView("landing")} onDashboard={() => setView("dashboard")} />;

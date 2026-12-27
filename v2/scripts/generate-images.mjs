@@ -18,6 +18,10 @@ const month = opt('month') ? Number(opt('month')) : undefined;
 const limit = opt('limit') ? Number(opt('limit')) : Infinity;
 const only = opt('only')?.split(',');
 const force = args.includes('--force');
+// --custom "path/file.png=subject" (repeatable) makes one-off images outside the list
+const custom = args.flatMap((a, i) => a === '--custom' ? [args[i + 1]] : [])
+  .map(c => { const [file, ...rest] = c.split('='); return { file, subject: rest.join('='), month: 0 }; });
+const SIZE = opt('size') || '1024x1024';
 const MODEL = opt('model') || 'gpt-image-2';
 const QUALITY = opt('quality') || 'medium';
 
@@ -34,9 +38,9 @@ function prompt(subject) {
   ].filter(Boolean).join(' ');
 }
 
-const list = JSON.parse(readFileSync(resolve(here, 'images-needed.json'), 'utf8'))
+const list = (custom.length ? custom : JSON.parse(readFileSync(resolve(here, 'images-needed.json'), 'utf8')))
   .filter(i => (only ? only.includes(i.file) : true))
-  .filter(i => (month ? i.month === month : true))
+  .filter(i => (month && !custom.length ? i.month === month : true))
   .filter(i => force || !existsSync(resolve(IMAGES_DIR, i.file)))
   .slice(0, limit);
 
@@ -48,7 +52,7 @@ async function one(img) {
       const res = await fetch('https://api.openai.com/v1/images/generations', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${process.env.OPENAI_API_KEY || 'sk-proxy-placeholder'}` },
-        body: JSON.stringify({ model: MODEL, prompt: prompt(img.subject), size: '1024x1024', quality: QUALITY, n: 1 }),
+        body: JSON.stringify({ model: MODEL, prompt: prompt(img.subject), size: SIZE, quality: QUALITY, n: 1 }),
       });
       const body = await res.json();
       if (!res.ok) throw new Error(`${res.status} ${body.error?.message || JSON.stringify(body).slice(0, 200)}`);

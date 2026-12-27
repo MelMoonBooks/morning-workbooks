@@ -148,10 +148,23 @@ export function WriteBox({ size = 40 }: { size?: number }) {
 
 // ── SvgObject ──
 // Simple black-and-white SVG illustrations for math activities
-export type SvgObjectType = "apple" | "star" | "fish" | "sun" | "heart" | "flower" | "moon" | "cloud" | "pumpkin" | "bell" | "diya";
+export type SvgObjectType = "apple" | "star" | "fish" | "sun" | "heart" | "flower" | "moon" | "cloud" | "pumpkin" | "bell" | "diya" | "candle" | "mango";
 
 export function SvgObject({ type, size = 36 }: { type: SvgObjectType; size?: number }) {
   const shapes: Record<string, React.ReactNode> = {
+    candle: (
+      <g stroke="#1f2937" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="13" y="18" width="10" height="22" rx="1.5"/>
+        <path d="M18 18 L18 14"/>
+        <path d="M18 4 Q23 10 18 14 Q13 10 18 4Z"/>
+      </g>
+    ),
+    mango: (
+      <g stroke="#1f2937" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M20 10 Q32 14 30 28 Q28 40 16 40 Q6 40 6 30 Q6 22 12 16 Q16 11 20 10Z"/>
+        <path d="M20 10 Q21 6 24 5"/><path d="M22 8 Q29 3 32 7 Q27 11 22 8Z"/>
+      </g>
+    ),
     apple: (
       <g stroke="#1f2937" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round">
         <path d="M18 10 Q10 10 8 20 Q6 32 12 38 Q15 42 18 42 Q21 42 24 38 Q30 32 28 20 Q26 10 18 10Z"/>
