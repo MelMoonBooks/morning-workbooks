@@ -17,7 +17,7 @@ const MONTH_NAMES = ["January","February","March","April","May","June",
   "July","August","September","October","November","December"];
 
 // ── AVAILABLE MONTHS ──
-// Only months in this list appear in the public month picker and paid CTA.
+// Only months in this list appear in the public month picker and download card.
 // Add a month here (1-12) once you've uploaded all its coloring images and
 // you're ready to sell that month's PDF. Currently: May + June only.
 const AVAILABLE_MONTHS: number[] = [5, 6];
@@ -109,7 +109,6 @@ function BookCard({ book }: { book: any }) {
         <div style={{ fontSize: 13, fontWeight: "bold", color: theme.textPrimary, lineHeight: 1.3 }}>{book.title}</div>
         <div style={{ fontSize: 11, color: theme.textMuted, marginTop: 4, lineHeight: 1.4 }}>{book.description.slice(0, 60)}…</div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 8 }}>
-          <div style={{ fontSize: 14, fontWeight: "bold", color: theme.textPrimary }}>${book.price.toFixed(2)}</div>
           {!book.available && <div style={{ fontSize: 10, fontWeight: "bold", color: theme.textMuted, background: colors.driftwood, borderRadius: 4, padding: "2px 8px" }}>Coming Soon</div>}
         </div>
       </div>
@@ -168,21 +167,18 @@ function ScaledWorksheet({ children, nativeWidth = 540 }: { children: React.Reac
   );
 }
 
-// ── Paid Month CTA card ──
+// ── Full-month download card (free) ──
 // Supports an optional second "available month" so end-of-month visitors can
-// buy either the current month or next month directly from the card without
-// hunting through the month dropdown.
-function PaidMonthCTA({
+// download either the current month or next month directly from the card
+// without hunting through the month dropdown.
+function MonthDownloadCTA({
   monthName, daysInMonth, monthNum, year,
   altMonthName, altDaysInMonth, altMonthNum, altYear,
-  isLive, launchFree, onBuy, onNotify,
+  onDownload,
 }: {
   monthName: string; daysInMonth: number; monthNum: number; year: number;
   altMonthName?: string; altDaysInMonth?: number; altMonthNum?: number; altYear?: number;
-  isLive: boolean;
-  launchFree: boolean;
-  onBuy: (overrideMonth?: number, overrideYear?: number) => void;
-  onNotify: () => void;
+  onDownload: (overrideMonth?: number, overrideYear?: number) => void;
 }) {
   const hasAlt = altMonthName !== undefined;
 
@@ -198,74 +194,34 @@ function PaidMonthCTA({
       </div>
       <div style={{ fontSize: 14, color: theme.textSecondary, marginBottom: 6, lineHeight: 1.5 }}>
         {hasAlt
-          ? <>Get a full month of personalized worksheets for your family — pick {monthName} or {altMonthName}.</>
-          : <>Get the full month of {monthName} for your family — {daysInMonth} personalized pages per child, ready to print.</>}
+          ? <>Download a full month of personalized worksheets for your family — pick {monthName} or {altMonthName}.</>
+          : <>Download the full month of {monthName} for your family — {daysInMonth} personalized pages per child, ready to print.</>}
       </div>
       <div style={{ fontSize: 11, color: theme.textPlaceholder, marginBottom: 14, fontStyle: "italic" }}>
         Launching with May &amp; June — more months added every few weeks.
       </div>
-      {launchFree ? (
-        <>
-          <div style={{ marginBottom: 4 }}>
-            <span style={{ fontSize: 18, color: theme.textPlaceholder, textDecoration: "line-through", fontWeight: "normal", marginRight: 10 }}>
-              $2.99
-            </span>
-            <span style={{ fontSize: 30, fontWeight: "bold", color: colors.deepTeal }}>FREE</span>
-          </div>
-          <div style={{ fontSize: 12, fontWeight: "bold", color: colors.deepTeal, marginBottom: 4, letterSpacing: 0.5 }}>
-            🎉 LAUNCH SPECIAL
-          </div>
-        </>
-      ) : (
-        <div style={{ fontSize: 28, fontWeight: "bold", color: theme.textPrimary, marginBottom: 4 }}>
-          $2.99 <span style={{ fontSize: 14, fontWeight: "normal", color: theme.textMuted }}>per month</span>
-        </div>
-      )}
-      <div style={{ fontSize: 11, color: theme.textPlaceholder, marginBottom: 14, fontStyle: "italic" }}>
-        One download covers all your kids
-      </div>
-      {isLive || launchFree ? (
-        <>
-          <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
-            <button onClick={() => onBuy(monthNum, year)} style={{
-              padding: "14px 22px", fontSize: 14, fontWeight: "bold", cursor: "pointer",
-              border: "none", borderRadius: 10,
-              background: colors.deepTeal, color: theme.buttonText,
-              boxShadow: "0 4px 12px rgba(0,0,0,0.15)",
-            }}>
-              ↓ Get {monthName} {launchFree ? "free" : ""} ({daysInMonth} days)
-            </button>
-            {hasAlt && (
-              <button onClick={() => onBuy(altMonthNum, altYear)} style={{
-                padding: "14px 22px", fontSize: 14, fontWeight: "bold", cursor: "pointer",
-                border: `2px solid ${colors.deepTeal}`, borderRadius: 10,
-                background: theme.cardBg, color: colors.deepTeal,
-              }}>
-                ↓ Get {altMonthName} {launchFree ? "free" : ""} ({altDaysInMonth} days)
-              </button>
-            )}
-          </div>
-          <div style={{ fontSize: 11, color: theme.textPlaceholder, marginTop: 10 }}>
-            {launchFree
-              ? "Instant PDF download · No account, no checkout"
-              : "Instant PDF download · Secure checkout via Stripe"}
-          </div>
-        </>
-      ) : (
-        <>
-          <div style={{
-            padding: "14px 32px", fontSize: 15, fontWeight: "bold",
-            border: `2px dashed ${colors.deepTeal}`, borderRadius: 10,
+      <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
+        <button onClick={() => onDownload(monthNum, year)} style={{
+          padding: "14px 22px", fontSize: 14, fontWeight: "bold", cursor: "pointer",
+          border: "none", borderRadius: 10,
+          background: colors.deepTeal, color: theme.buttonText,
+          boxShadow: "0 4px 12px rgba(0,0,0,0.15)",
+        }}>
+          ↓ Download {monthName} ({daysInMonth} days)
+        </button>
+        {hasAlt && (
+          <button onClick={() => onDownload(altMonthNum, altYear)} style={{
+            padding: "14px 22px", fontSize: 14, fontWeight: "bold", cursor: "pointer",
+            border: `2px solid ${colors.deepTeal}`, borderRadius: 10,
             background: theme.cardBg, color: colors.deepTeal,
-            display: "inline-block",
           }}>
-            Coming soon
-          </div>
-          <div style={{ fontSize: 11, color: theme.textPlaceholder, marginTop: 10 }}>
-            Full month PDF coming this week
-          </div>
-        </>
-      )}
+            ↓ Download {altMonthName} ({altDaysInMonth} days)
+          </button>
+        )}
+      </div>
+      <div style={{ fontSize: 11, color: theme.textPlaceholder, marginTop: 10 }}>
+        Free PDF download · No account needed · One download covers all your kids
+      </div>
     </div>
   );
 }
@@ -322,7 +278,7 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
     identifyUser(trimmed, { signed_up_for: "printed_books_waitlist" });
     track("printed_books_interest", {
       email: trimmed,
-      // Carry the customer's current customization context — useful to know
+      // Carry the visitor's current customization context — useful to know
       // what kind of family is most interested in printed books.
       currentTraditions: traditions,
       currentRegions: regions,
@@ -337,51 +293,30 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
     setBirthdays(prev => prev.filter(b => b.id !== id));
   };
 
-  // ──────────────────────────────────────────────────────────────
-  // STRIPE PAYMENT LINK — live URL for the $2.99 Full Month PDF product
-  // ──────────────────────────────────────────────────────────────
-  const STRIPE_PAYMENT_LINK: string | null = "https://buy.stripe.com/eVq4gr8hAd32gVX32M2wU00";
-
-  // ── LAUNCH SPECIAL: month PDFs are free while we burn through free ad spend.
-  // Flip this to false to re-enable paid Stripe checkout.
-  const LAUNCH_FREE = true;
-
-  // Accept an optional month override — so the paid CTA can offer both the
-  // current AND next month independently of which month is selected in the
-  // preview picker.
-  const handleBuyMonthPDF = (overrideMonth?: number, overrideYear?: number) => {
-    const buyMonth = overrideMonth ?? month;
-    const buyYear  = overrideYear  ?? year;
+  // Full-month PDFs are always free. Accept an optional month override so
+  // the download card can offer both the current AND next month
+  // independently of which month is selected in the preview picker.
+  const handleDownloadMonthPDF = (overrideMonth?: number, overrideYear?: number) => {
+    const dlMonth = overrideMonth ?? month;
+    const dlYear  = overrideYear  ?? year;
     track("get_full_month_clicked", {
       childName: childName || "(unnamed)",
-      age, month: buyMonth, year: buyYear,
+      age, month: dlMonth, year: dlYear,
       traditions, regions,
       birthdayCount: birthdays.length,
-      launchFree: LAUNCH_FREE,
     });
-    if (LAUNCH_FREE || STRIPE_PAYMENT_LINK) {
-      // Save the customer's customization to localStorage so the
-      // success page (after Stripe redirects back) can regenerate the
-      // 31-page PDF with the same name/age/traditions/country/birthdays
-      // the customer saw on screen.
-      try {
-        localStorage.setItem("pendingMonthPDF", JSON.stringify({
-          name: childName, age, month: buyMonth, year: buyYear, traditions, regions, birthdays,
-          timestamp: Date.now(),
-        }));
-      } catch (e) {
-        console.warn("Could not save pending order to localStorage:", e);
-      }
-      if (LAUNCH_FREE) {
-        // Skip Stripe entirely — go straight to the success page where the
-        // PDF is generated client-side, same as if we'd come back from Stripe.
-        track("free_month_started", { paymentMethod: "launch_free" });
-        window.location.href = window.location.pathname + "?paid=success";
-      } else if (STRIPE_PAYMENT_LINK) {
-        track("payment_started", { paymentMethod: "stripe_payment_link" });
-        window.location.href = STRIPE_PAYMENT_LINK;
-      }
+    // Save the customization so the download page can build the full-month
+    // PDF with the same name/age/traditions/country/birthdays shown on screen.
+    try {
+      localStorage.setItem("pendingMonthPDF", JSON.stringify({
+        name: childName, age, month: dlMonth, year: dlYear, traditions, regions, birthdays,
+        timestamp: Date.now(),
+      }));
+    } catch (e) {
+      console.warn("Could not save month PDF settings to localStorage:", e);
     }
+    track("free_month_started", {});
+    window.location.href = window.location.pathname + "?download=month";
   };
 
   // Single-select: clicking a tradition replaces whatever was selected before.
@@ -407,7 +342,7 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
   const daysInMonth = new Date(year, month, 0).getDate();
   const monthName = MONTH_NAMES[month - 1];
 
-  // Always offer both available months on the paid CTA when user is viewing
+  // Always offer both available months on the download card when user is viewing
   // one of them. Only counts months that are in AVAILABLE_MONTHS — no point
   // promoting July when July images aren't ready yet.
   let altMonthProps: {
@@ -772,9 +707,9 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
           </button>
         </div>
 
-        {/* ── Show all days + paid full-month CTA. When an alt month is
+        {/* ── Show all days + full-month download card. When an alt month is
             available, expand BOTH months stacked so parents can preview the
-            full content of each before deciding which to buy. ── */}
+            full content of each before deciding which to download. ── */}
         {(() => {
           const hasAlt = altMonthProps.altMonthName !== undefined;
           const primaryDays  = daysInMonth;
@@ -809,17 +744,14 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
 
               {showMonth && (
                 <>
-                  {/* Paid CTA at top of month view */}
-                  <PaidMonthCTA
+                  {/* Download card at top of month view */}
+                  <MonthDownloadCTA
                     monthName={monthName}
                     daysInMonth={daysInMonth}
                     monthNum={month}
                     year={year}
                     {...altMonthProps}
-                    isLive={STRIPE_PAYMENT_LINK !== null}
-                    launchFree={LAUNCH_FREE}
-                    onBuy={handleBuyMonthPDF}
-                    onNotify={onSwitch}
+                    onDownload={handleDownloadMonthPDF}
                   />
 
                   {/* Primary month — all days */}
@@ -874,17 +806,14 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
                     </>
                   )}
 
-                  {/* Paid CTA at bottom of month view */}
-                  <PaidMonthCTA
+                  {/* Download card at bottom of month view */}
+                  <MonthDownloadCTA
                     monthName={monthName}
                     daysInMonth={daysInMonth}
                     monthNum={month}
                     year={year}
                     {...altMonthProps}
-                    isLive={STRIPE_PAYMENT_LINK !== null}
-                    launchFree={LAUNCH_FREE}
-                    onBuy={handleBuyMonthPDF}
-                    onNotify={onSwitch}
+                    onDownload={handleDownloadMonthPDF}
                   />
                 </>
               )}
@@ -906,32 +835,6 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
         ) : (
           <div style={{ textAlign: "center", padding: "24px 0", color: theme.textPlaceholder, fontSize: 13 }}>No coloring books match the current selection yet. More coming soon!</div>
         )}
-      </section>
-      )}
-
-      {/* Pricing — hidden for first launch */}
-      {false && (
-      <section style={{ position: "relative", zIndex: 1, maxWidth: 800, margin: "0 auto", padding: "32px 24px", background: colors.softTeal, borderRadius: 20, marginTop: 8 }}>
-        <div style={{ textAlign: "center", marginBottom: 24 }}>
-          <div style={{ fontSize: 22, fontWeight: "bold", color: theme.textPrimary }}>Simple Pricing</div>
-          <div style={{ fontSize: 14, color: theme.textMuted, marginTop: 4 }}>Start free. Upgrade when you're ready.</div>
-        </div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 16 }}>
-          {[
-            { name: "Free", price: "$0", detail: "Preview app, save profiles" },
-            { name: "PDF Download", price: "$2.99", detail: "One month's PDF" },
-            { name: "PDF Subscription", price: "$4.99/mo", detail: "Current month auto-unlocked" },
-            { name: "1 Printed Book", price: "$24.99", detail: "One month, printed & shipped" },
-            { name: "3 Printed Books", price: "$59.99", detail: "Save $15" },
-            { name: "12 Printed Books", price: "$199.99", detail: "Full year, save $100" },
-          ].map(tier => (
-            <div key={tier.name} style={{ border: `1.5px solid ${theme.cardBorder}`, borderRadius: 12, padding: 20, background: theme.cardBg, textAlign: "center" }}>
-              <div style={{ fontSize: 13, fontWeight: "bold", color: theme.textPrimary, marginBottom: 4 }}>{tier.name}</div>
-              <div style={{ fontSize: 22, fontWeight: "bold", color: theme.textPrimary, marginBottom: 4 }}>{tier.price}</div>
-              <div style={{ fontSize: 12, color: theme.textMuted }}>{tier.detail}</div>
-            </div>
-          ))}
-        </div>
       </section>
       )}
 
@@ -1250,12 +1153,11 @@ function TestWorkbook({ onSwitch, onDashboard }: { onSwitch: () => void; onDashb
   );
 }
 
-// ── Paid Success Page ──
-// Shown after a customer successfully pays via Stripe. Reads their
-// customization from localStorage and auto-generates a 31-page PDF
-// for download. Customer can also re-customize for additional kids
-// (one purchase covers the whole family).
-function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
+// ── Full-month download page ──
+// Reads the visitor's customization from localStorage and auto-generates
+// the full-month PDF. They can also re-customize for additional kids or a
+// different month.
+function MonthDownloadPage({ onBackToLanding }: { onBackToLanding: () => void }) {
   const [order, setOrder] = useState<{
     name: string; age: number; month: number; year: number;
     traditions: string[]; regions: string[]; birthdays: Birthday[];
@@ -1265,8 +1167,8 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
   const [error, setError] = useState<string | null>(null);
   const autoRanRef = useRef(false);
 
-  // Editable copy of the order so customer can regenerate for siblings
-  // (and pick a different month if they paid for the wrong one)
+  // Editable copy so the visitor can regenerate for siblings
+  // (or pick a different month)
   const [editName, setEditName] = useState("");
   const [editAge, setEditAge] = useState(5);
   const [editTraditions, setEditTraditions] = useState<string[]>(["universal"]);
@@ -1288,7 +1190,7 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
         setEditBirthdays(parsed.birthdays || []);
         setEditMonth(parsed.month || new Date().getMonth() + 1);
         setEditYear(parsed.year || new Date().getFullYear());
-        // Track successful payment completion with the customization context
+        // Track that the download page opened, with the customization context
         track("payment_completed", {
           childName: parsed.name || "(unnamed)",
           age: parsed.age,
@@ -1299,7 +1201,7 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
           birthdayCount: (parsed.birthdays || []).length,
         });
       } else {
-        // No pending order found — customer reached this URL directly.
+        // No pending order found — visitor reached this URL directly.
         // We'll still let them generate a PDF, just with defaults.
         setOrder({
           name: "", age: 5, month: new Date().getMonth() + 1, year: new Date().getFullYear(),
@@ -1446,7 +1348,7 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
       });
 
       // Clear the pending order only after the first auto-download — keep around
-      // if customer wants to regenerate for siblings.
+      // if the visitor wants to regenerate for siblings.
       if (!isRegen) {
         try { localStorage.removeItem("pendingMonthPDF"); } catch {}
       }
@@ -1482,7 +1384,7 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
   if (!order) {
     return (
       <div style={{ minHeight: "100vh", background: theme.pageBg, fontFamily: "Georgia,serif", display: "flex", alignItems: "center", justifyContent: "center", padding: 24 }}>
-        <div style={{ textAlign: "center", color: theme.textMuted }}>Loading your order…</div>
+        <div style={{ textAlign: "center", color: theme.textMuted }}>Loading your worksheets…</div>
       </div>
     );
   }
@@ -1497,7 +1399,7 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
         <div style={{ textAlign: "center", marginBottom: 32 }}>
           <div style={{ fontSize: 48, marginBottom: 12 }}>🎉</div>
           <h1 style={{ fontSize: 28, fontWeight: "bold", color: theme.textPrimary, margin: "0 0 8px" }}>
-            Thank you for your purchase!
+            Your free month is on its way!
           </h1>
           <p style={{ fontSize: 15, color: theme.textSecondary, margin: 0, lineHeight: 1.5 }}>
             Your full month of {monthName} {order.year} — {daysInMonth} personalized worksheets — is being generated below.
@@ -1568,10 +1470,10 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
             Have more than one child, or need a different month?
           </div>
           <div style={{ fontSize: 13, color: theme.textMuted, marginBottom: 16, lineHeight: 1.5 }}>
-            Your purchase covers the whole family. Edit the name, month, or any other details below, then download a personalized PDF.
+            Make as many as you like. Edit the name, month, or any other details below, then download a personalized PDF.
           </div>
 
-          {/* Month selector — lets customer fix a wrong-month purchase */}
+          {/* Month selector — lets the visitor pick a different month */}
           <div style={{ marginBottom: 12 }}>
             <div style={{ fontSize: 10, fontWeight: "bold", color: theme.textMuted, marginBottom: 4 }}>MONTH</div>
             <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
@@ -1689,17 +1591,17 @@ function PaidSuccessPage({ onBackToLanding }: { onBackToLanding: () => void }) {
   );
 }
 
-// ── Root: toggle between landing page, workbook, and paid-success ──
+// ── Root: toggle between landing page, workbook, and month download page ──
 function TestApp() {
-  // Detect ?paid=success in URL to auto-route to the success page
-  const initialView: "landing" | "workbook" | "dashboard" | "paid-success" = (() => {
+  // Detect ?download=month (or the older ?paid=success) in the URL to open the month download page
+  const initialView: "landing" | "workbook" | "dashboard" | "month-download" = (() => {
     if (typeof window !== "undefined") {
       const params = new URLSearchParams(window.location.search);
-      if (params.get("paid") === "success") return "paid-success";
+      if (params.get("download") === "month" || params.get("paid") === "success") return "month-download";
     }
     return "landing";
   })();
-  const [view, setView] = useState<"landing" | "workbook" | "dashboard" | "paid-success">(initialView);
+  const [view, setView] = useState<"landing" | "workbook" | "dashboard" | "month-download">(initialView);
 
   const goToLanding = () => {
     // Clean query params from URL when navigating back to landing
@@ -1709,7 +1611,7 @@ function TestApp() {
     setView("landing");
   };
 
-  if (view === "paid-success") return <PaidSuccessPage onBackToLanding={goToLanding} />;
+  if (view === "month-download") return <MonthDownloadPage onBackToLanding={goToLanding} />;
   if (view === "dashboard") return <ContentDashboard onBack={() => setView("workbook")} />;
   if (view === "workbook") return <TestWorkbook onSwitch={() => setView("landing")} onDashboard={() => setView("dashboard")} />;
   return <TestLandingPage onSwitch={() => setView("workbook")} />;
