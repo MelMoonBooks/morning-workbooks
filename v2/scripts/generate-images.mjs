@@ -18,7 +18,7 @@ const month = opt('month') ? Number(opt('month')) : undefined;
 const limit = opt('limit') ? Number(opt('limit')) : Infinity;
 const only = opt('only')?.split(',');
 const force = args.includes('--force');
-const MODEL = opt('model') || 'gpt-image-1';
+const MODEL = opt('model') || 'gpt-image-2';
 const QUALITY = opt('quality') || 'medium';
 
 const RELIGIOUS = /\b(Mary|Jesus|Saint|angel|nativity|manger|Ganesha|Krishna|Rama|Sita|Hanuman|Durga|Lakshmi|Saraswati|Shiva|Nandi|Buddha|guru|wise men|tomb|Gabriel|Lady|God)\b/i;
