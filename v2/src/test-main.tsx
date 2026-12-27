@@ -18,9 +18,9 @@ const MONTH_NAMES = ["January","February","March","April","May","June",
 
 // ── AVAILABLE MONTHS ──
 // Only months in this list appear in the public month picker and download card.
-// Add a month here (1-12) once you've uploaded all its coloring images and
-// you're ready to sell that month's PDF. Currently: May + June only.
-const AVAILABLE_MONTHS: number[] = [5, 6];
+// All 12 months are open. Days without a coloring image yet show a dashed
+// box with the picture's description instead.
+const AVAILABLE_MONTHS: number[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 const isMonthAvailable = (m: number) => AVAILABLE_MONTHS.includes(m);
 // First available month, used as fallback default if today's month isn't ready yet
 const FIRST_AVAILABLE_MONTH = AVAILABLE_MONTHS[0] ?? 1;
@@ -29,9 +29,8 @@ const TRADITIONS = [
   { id: "universal",            label: "Non-religious" },
   { id: "hindu",                label: "Hindu" },
   { id: "christian-catholic",   label: "Catholic" },
-  { id: "christian-protestant", label: "Protestant" },
-  { id: "jewish",               label: "Jewish" },
-  { id: "muslim",               label: "Muslim" },
+  // Protestant, Jewish and Muslim are turned off for now; their content
+  // files are kept in src/content/themes for later.
 ];
 
 // Grade levels — replaces raw ages in the UI. Internally we still pass
@@ -44,7 +43,7 @@ const GRADES = [
   { id: "preschool",    label: "Preschool",    risingLabel: "Rising TK",   age: 3, hidden: false },
   { id: "tk",           label: "TK",           risingLabel: "Rising K",    age: 4, hidden: false },
   { id: "kindergarten", label: "Kindergarten", risingLabel: "Rising 1st",  age: 5, hidden: false },
-  { id: "first",        label: "1st",          risingLabel: "Rising 2nd",  age: 6, hidden: true  }, // hidden until 1st-grade-specific exercises are built
+  { id: "first",        label: "1st",          risingLabel: "Rising 2nd",  age: 6, hidden: false },
 ];
 
 // During Jun/Jul/Aug, kids are "rising" to the next grade
@@ -196,9 +195,6 @@ function MonthDownloadCTA({
         {hasAlt
           ? <>Download a full month of personalized worksheets for your family — pick {monthName} or {altMonthName}.</>
           : <>Download the full month of {monthName} for your family — {daysInMonth} personalized pages per child, ready to print.</>}
-      </div>
-      <div style={{ fontSize: 11, color: theme.textPlaceholder, marginBottom: 14, fontStyle: "italic" }}>
-        Launching with May &amp; June — more months added every few weeks.
       </div>
       <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
         <button onClick={() => onDownload(monthNum, year)} style={{
@@ -545,7 +541,6 @@ function TestLandingPage({ onSwitch }: { onSwitch: () => void }) {
         <div style={{ background: theme.cardBg, borderRadius: 12, border: `1.5px solid ${theme.cardBorder}`, padding: 20, marginBottom: 16, boxShadow: "0 2px 8px rgba(0,0,0,0.04)" }}>
           <div style={{ fontSize: 13, fontWeight: "bold", color: theme.textPrimary, marginBottom: 2, textTransform: "uppercase", letterSpacing: 0.8 }}>Customize the preview</div>
           <div style={{ fontSize: 11, color: theme.textPlaceholder, marginBottom: 4, fontStyle: "italic" }}>Try different combinations to see how the worksheet adapts.</div>
-          <div style={{ fontSize: 11, color: theme.textPlaceholder, marginBottom: 12, fontStyle: "italic" }}>Launching with May &amp; June — more months added every few weeks.</div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
             <div style={{ flex: "1 1 160px" }}>
               <div style={{ fontSize: 10, fontWeight: "bold", color: theme.textMuted, marginBottom: 4 }}>CHILD'S NAME</div>

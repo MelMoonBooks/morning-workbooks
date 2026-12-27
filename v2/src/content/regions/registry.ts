@@ -20,14 +20,13 @@ export interface RegionConfig {
 import { usHolidays } from './us/holidays';
 import { indiaHolidays } from './india/holidays';
 import { indiaActivities } from './india/activities';
-import { ukHolidays } from './uk/holidays';
+// UK is turned off for now (uk/holidays.ts is kept for later).
 
 // ── Registry ──
 // Order here determines display order in UI
 export const REGIONS: RegionConfig[] = [
   { id: "us",    label: "United States",   flag: "🇺🇸", holidays: usHolidays,    activities: {} },
   { id: "india", label: "India",           flag: "🇮🇳", holidays: indiaHolidays,  activities: indiaActivities },
-  { id: "uk",    label: "United Kingdom",  flag: "🇬🇧", holidays: ukHolidays,     activities: {} },
 ];
 
 // Convenience lookups used by getDayContent()
